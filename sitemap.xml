@@ -235,6 +235,12 @@
 
   <!-- Skill maps -->
   <url>
+    <loc>https://enaasan.online/skill-map/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://enaasan.online/skill-map/it/</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
