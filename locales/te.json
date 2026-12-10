@@ -692,5 +692,18 @@
   "faq.q31.question": "నా అభిప్రాయాలను రుద్దకుండా నా పిల్లల కెరీర్ నిర్ణయానికి ఎలా మద్దతు ఇవ్వాలి?",
   "faq.q31.answer": "కనీసం మొదట్లో, సలహా ఇవ్వడం కంటే ఎక్కువ అడగండి — \"ఇందులో నీకు ఏమి నచ్చుతోంది?\" అనే ప్రశ్న, మీ సొంత అభిప్రాయం చెప్పడం కంటే ఎక్కువ తెలియజేస్తుంది. మీ ఆందోళనలను నిజాయితీగా పంచుకోండి, కానీ వాటిని తుది తీర్పుగా కాకుండా పలు అభిప్రాయాల్లో ఒకటిగా ఉంచండి. విద్యార్థి నిజంగా భాగస్వామిగా తీసుకున్న నిర్ణయాలు, పైనుంచి అప్పగించిన వాటికంటే ఎక్కువ నిబద్ధతతో కొనసాగించబడతాయి.",
   "faq.q32.question": "నా పిల్లలు సంప్రదాయేతర రంగాన్ని (కళలు, క్రీడలు, content creation) ఎంచుకోవాలనుకుంటున్నారు. నేను ఆందోళన పడాలా?",
-  "faq.q32.answer": "రంగం పేరు గురించి కాకుండా, వాస్తవికమైన ప్రణాళిక ఉందా అని చూడండి — ఆదాయ అవకాశం, నైపుణ్యం పెంచుకునే మార్గం, plan A పని చేయకపోతే ప్రత్యామ్నాయం. సంప్రదాయేతర రంగాలు గణనీయంగా పరిణతి చెందాయి; ఇప్పుడు వాటిలో స్పష్టమైన కెరీర్ మెట్లు కనిపిస్తున్నాయి. సరైన ప్రశ్న \"ఇది నిజమైన కెరీరేనా\" కాదు, \"ప్రణాళిక ఏమిటి\" అనేదే."
+  "faq.q32.answer": "రంగం పేరు గురించి కాకుండా, వాస్తవికమైన ప్రణాళిక ఉందా అని చూడండి — ఆదాయ అవకాశం, నైపుణ్యం పెంచుకునే మార్గం, plan A పని చేయకపోతే ప్రత్యామ్నాయం. సంప్రదాయేతర రంగాలు గణనీయంగా పరిణతి చెందాయి; ఇప్పుడు వాటిలో స్పష్టమైన కెరీర్ మెట్లు కనిపిస్తున్నాయి. సరైన ప్రశ్న \"ఇది నిజమైన కెరీరేనా\" కాదు, \"ప్రణాళిక ఏమిటి\" అనేదే.",
+  "map.title": "From what you studied to the job you want",
+  "map.body": "Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.",
+  "map.privacy": "Runs in your browser. Your selections stay on this device.",
+  "map.tour": "Guided tour",
+  "map.clear": "Clear my subjects",
+  "map.pres": "Presentation mode",
+  "map.legend_known": "Subject you have studied",
+  "map.legend_have": "Skill you have a start on",
+  "map.legend_gap": "Skill to build",
+  "map.col_k": "1. What you studied",
+  "map.col_s": "2. What you can do",
+  "map.col_r": "3. Jobs",
+  "map.note": "A starting point, not a rule. Employers ask for different things, and a start on a skill is not the same as being good at it. The links are our judgement from common job requirements."
 }

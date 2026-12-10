@@ -692,5 +692,18 @@
   "faq.q31.question": "How can I support my child's career decision without pushing my own preferences onto them?",
   "faq.q31.answer": "Ask more than you advise, at least at first — \"What do you enjoy about this?\" tells you more than stating your own opinion. Share your concerns honestly, but frame them as one input among several rather than the final word. Decisions that are truly co-owned by the student tend to be pursued with more commitment than ones handed down.",
   "faq.q32.question": "My child wants to pursue something non-traditional (arts, sports, content creation). Should I be worried?",
-  "faq.q32.answer": "Worry less about the field label and more about whether there's a realistic plan — income potential, skill-building path, and a fallback if plan A doesn't work out. Non-traditional fields have matured significantly and now have visible career ladders; the right question is \"what's the plan,\" not \"is this a real career.\""
+  "faq.q32.answer": "Worry less about the field label and more about whether there's a realistic plan — income potential, skill-building path, and a fallback if plan A doesn't work out. Non-traditional fields have matured significantly and now have visible career ladders; the right question is \"what's the plan,\" not \"is this a real career.\"",
+  "map.title": "From what you studied to the job you want",
+  "map.body": "Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.",
+  "map.privacy": "Runs in your browser. Your selections stay on this device.",
+  "map.tour": "Guided tour",
+  "map.clear": "Clear my subjects",
+  "map.pres": "Presentation mode",
+  "map.legend_known": "Subject you have studied",
+  "map.legend_have": "Skill you have a start on",
+  "map.legend_gap": "Skill to build",
+  "map.col_k": "1. What you studied",
+  "map.col_s": "2. What you can do",
+  "map.col_r": "3. Jobs",
+  "map.note": "A starting point, not a rule. Employers ask for different things, and a start on a skill is not the same as being good at it. The links are our judgement from common job requirements."
 }
