@@ -1,6 +1,7 @@
 /* enaasan skill map engine. Reads window.SKILLMAP (data per branch). Runs in the browser only; nothing is sent anywhere. */
 (function () {
   var D = window.SKILLMAP, K = D.K, S = D.S, R = D.R, TOUR = D.TOUR;
+  if (D.label) document.querySelector('#branch').textContent = D.label;
 
   /* ---- state ---- */
   var KEY = D.key;

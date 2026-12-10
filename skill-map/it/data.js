@@ -59,5 +59,5 @@
     { cap: 'Same student, different job: a data analyst. The gaps change, so the plan changes.', known: P, role: 'data' },
     { cap: 'Your turn. Select the subjects you have studied and pick the job you are curious about.', known: [] }
   ];
-  window.SKILLMAP = { key: 'enaasan_skillmap', K: K, S: S, R: R, TOUR: TOUR };
+  window.SKILLMAP = { key: 'enaasan_skillmap', label: 'Computer Science / IT', K: K, S: S, R: R, TOUR: TOUR };
 })();

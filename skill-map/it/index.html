@@ -44,6 +44,7 @@ footer{background:var(--ink);border-top:1px solid var(--border);padding:32px 20p
 footer .footer-links{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;margin:12px 0}
 footer a{color:var(--mist)}
 
+.eyebrow{font-family:'DM Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);margin:0 0 10px}
 .hero h1{font-size:clamp(30px,5vw,50px);max-width:20ch}
 .hero p{color:var(--mist);max-width:62ch;margin:14px 0 0;font-size:17px}
 .priv{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-size:14px;color:var(--ok);border:1px solid var(--ok);border-radius:99px;padding:6px 14px}
@@ -123,6 +124,7 @@ svg.lines path{fill:none;stroke-width:2;stroke-linecap:round;animation:draw .35s
 
 <main>
 <section class="band hero"><div class="wrap">
+  <p class="eyebrow" id="branch"></p>
   <h1 data-i18n="map.title">From what you studied to the job you want</h1>
   <p data-i18n="map.body">Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.</p>
   <div class="priv">● <span data-i18n="map.privacy">Runs in your browser. Your selections stay on this device.</span></div>

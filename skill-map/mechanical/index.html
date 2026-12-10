@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<title>Mechanical Engineering Skills Map: from your subjects to the job you want | enaasan</title>
+<meta name="description" content="See how what you studied in Mechanical Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser."/>
+<link rel="canonical" href="https://enaasan.online/skill-map/mechanical/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="enaasan"/>
+<meta property="og:url" content="https://enaasan.online/skill-map/mechanical/"/>
+<meta property="og:title" content="Mechanical Engineering Skills Map: from your subjects to the job you want | enaasan"/>
+<meta property="og:description" content="Select the subjects you studied, pick a job and see which skills you already have a start on and which are gaps."/>
+<meta property="og:image" content="https://enaasan.online/assets/og-image.jpg"/>
+<meta property="og:locale" content="en_IN"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Mechanical Engineering Skills Map: from your subjects to the job you want | enaasan"/>
+<meta name="twitter:description" content="Select the subjects you studied, pick a job and see which skills you already have a start on and which are gaps."/>
+<meta name="twitter:image" content="https://enaasan.online/assets/og-image.jpg"/>
+<meta name="author" content="Siddique Ahamed"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"enaasan Mechanical Engineering Skills Map","url":"https://enaasan.online/skill-map/mechanical/","applicationCategory":"EducationalApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"Organization","name":"enaasan","url":"https://enaasan.online/"}}</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--ok:#5fd39a;--bad:#ff8a7a}
+[data-theme="light"]{--ok:#146c43;--bad:#a3271a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--chalk);font:16px/1.55 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}[data-theme="light"] a{color:var(--chalk)}
+h1,h2,h3{font-family:'Syne',sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button{font:inherit;color:var(--chalk)}
+.band{padding:clamp(24px,4vw,48px) max(4vw,12px)}.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px max(5vw,16px);border-bottom:1px solid var(--border)}
+.nav-row1{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.nav-logo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--chalk);text-decoration:none}
+.nav-logo span{color:var(--gold)}
+.nav-back{font-size:.84rem;color:var(--mist);border:1px solid var(--border);padding:7px 14px;border-radius:100px;text-decoration:none}
+footer{background:var(--ink);border-top:1px solid var(--border);padding:32px 20px;text-align:center;color:var(--mist);font-size:.85rem}
+footer .footer-links{display:flex;gap:10px 22px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+footer a{color:var(--mist)}
+
+.eyebrow{font-family:'DM Mono',monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);margin:0 0 10px}
+.hero h1{font-size:clamp(30px,5vw,50px);max-width:20ch}
+.hero p{color:var(--mist);max-width:62ch;margin:14px 0 0;font-size:17px}
+.priv{display:inline-flex;gap:8px;align-items:center;margin-top:16px;font-size:14px;color:var(--ok);border:1px solid var(--ok);border-radius:99px;padding:6px 14px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{background:var(--gold);color:#1a1405;border:0;border-radius:10px;padding:10px 18px;min-height:44px;font-weight:700;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--chalk);border:1px solid var(--gold)}
+.btn[aria-pressed=true]{background:var(--gold);color:#1a1405}
+.legend{display:flex;gap:8px 18px;flex-wrap:wrap;margin:18px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mist)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:4px;vertical-align:-2px;margin-right:6px;border:2px solid var(--border)}
+.legend .k i{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 35%,transparent)}
+.legend .h i{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 30%,transparent)}
+.legend .g i{border-color:var(--bad);border-style:dashed}
+
+/* the map */
+.stage{position:relative;margin-top:22px}
+.cols{position:relative;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(18px,7vw,90px);align-items:stretch}
+.col{display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.col h2{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);font-family:'DM Mono',monospace;font-weight:500;margin-bottom:4px}
+svg.lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+svg.lines path{fill:none;stroke-width:2;stroke-linecap:round;animation:draw .35s ease-out}
+@keyframes draw{from{opacity:0}to{opacity:1}}
+.ln-k{stroke:var(--gold)}.ln-have{stroke:var(--ok)}.ln-gap{stroke:var(--bad);stroke-dasharray:5 5}.ln-help{stroke-dasharray:2 6}
+.node{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 10px;min-height:44px;font-size:clamp(11px,1.5vw,13.5px);line-height:1.25;cursor:pointer;transition:opacity .2s,box-shadow .2s,border-color .2s}
+.node:hover{border-color:var(--gold)}
+.node small{display:block;color:var(--mist);font-size:.82em;margin-top:2px}
+.node.known{border-color:var(--gold);background:color-mix(in srgb,var(--gold) 16%,var(--card));box-shadow:0 0 14px color-mix(in srgb,var(--gold) 40%,transparent)}
+.node.have{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.node.gap{border-style:dashed;border-color:var(--bad)}
+.node.role{background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 30%,var(--card)) calc(var(--r,0)*100%),var(--card) calc(var(--r,0)*100%))}
+.node.sel{outline:3px solid var(--gold);outline-offset:2px}
+.node.dim{opacity:.32}
+.pres .node{font-size:clamp(14px,1.7vw,17px);padding:12px 14px}
+.pres .band{padding-inline:max(2vw,10px)}.pres .wrap{max-width:1600px}
+
+/* detail panel */
+.panel{position:sticky;bottom:8px;z-index:5;margin-top:18px;max-height:34vh;overflow:auto;background:var(--ink);border:1px solid var(--border);border-radius:14px;padding:16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.panel h3{font-size:19px;margin-bottom:6px}.panel p{margin:6px 0;color:var(--mist)}.panel ul{margin:6px 0;padding-left:18px}.panel li{margin:6px 0}
+.panel .tag{display:inline-block;font-size:12.5px;border-radius:99px;padding:2px 9px;margin-right:4px;border:1px solid var(--border)}
+.panel .tag.have{color:var(--chalk);border-color:var(--ok)}.panel .tag.gap{color:var(--chalk);border-color:var(--bad)}
+.panel .step{color:var(--chalk)}
+.tour{border-left:4px solid var(--gold);padding:4px 0 4px 12px;margin-bottom:12px}
+.tour .cap{font-size:17px;color:var(--chalk);margin:0 0 10px}
+.tour .acts{display:flex;gap:8px;flex-wrap:wrap}
+.tour .acts button{padding:8px 14px;min-height:40px;border-radius:9px;border:1px solid var(--gold);background:transparent;cursor:pointer}
+.tour .acts button.go{background:var(--gold);color:#1a1405;font-weight:700}
+.note{font-size:13px;color:var(--mist);margin-top:18px;max-width:75ch}
+.author-box{max-width:1240px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link href="/css/lang-styles.css" rel="stylesheet"/>
+<link href="/css/theme-styles.css" rel="stylesheet"/>
+<link href="/css/author-box.css" rel="stylesheet"/>
+</head>
+<body>
+<script>
+  fetch('/components/cookie-consent.html').then(function (r) { return r.text(); }).then(function (html) {
+    var temp = document.createElement('div'); temp.innerHTML = html;
+    document.body.insertBefore(temp.firstElementChild, document.body.firstChild);
+    temp.querySelectorAll('script').forEach(function (old) { var s = document.createElement('script'); s.textContent = old.textContent; document.body.appendChild(s); });
+  }).catch(function (e) { console.error('Failed to load cookie consent:', e); });
+</script>
+
+<nav>
+<div class="nav-row1"><a class="nav-logo" href="/index.html">en<span>aasan</span></a><a class="nav-back" data-i18n="nav.back_home" href="/index.html">← Back to home</a></div>
+<div aria-label="Select language" class="lang-switcher" role="group">
+<button aria-pressed="true" class="lang-pill" data-lang="en" type="button">EN</button>
+<button aria-pressed="false" class="lang-pill" data-lang="ta" type="button">தமிழ்</button>
+<button aria-pressed="false" class="lang-pill" data-lang="te" type="button">తెలుగు</button>
+<button aria-pressed="false" class="lang-pill" data-lang="hi" type="button">हिंदी</button>
+</div>
+<div aria-label="Select theme" class="theme-switcher" role="group">
+<button aria-pressed="true" aria-label="Dark theme" class="theme-pill" data-theme="dark" title="Dark" type="button"></button>
+<button aria-pressed="false" aria-label="Light theme" class="theme-pill" data-theme="light" title="Light" type="button"></button>
+<button aria-pressed="false" aria-label="Slate theme" class="theme-pill" data-theme="slate" title="Slate" type="button"></button>
+</div>
+</nav>
+
+<main>
+<section class="band hero"><div class="wrap">
+  <p class="eyebrow" id="branch"></p>
+  <h1 data-i18n="map.title">From what you studied to the job you want</h1>
+  <p data-i18n="map.body">Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.</p>
+  <div class="priv">● <span data-i18n="map.privacy">Runs in your browser. Your selections stay on this device.</span></div>
+  <div class="bar">
+    <button class="btn" id="tour" type="button" data-i18n="map.tour">Guided tour</button>
+    <button class="btn ghost" id="clear" type="button" data-i18n="map.clear">Clear my subjects</button>
+    <button class="btn ghost" id="pres" type="button" aria-pressed="false" data-i18n="map.pres">Presentation mode</button>
+  </div>
+  <ul class="legend">
+    <li class="k"><i></i><span data-i18n="map.legend_known">Subject you have studied</span></li>
+    <li class="h"><i></i><span data-i18n="map.legend_have">Skill you have a start on</span></li>
+    <li class="g"><i></i><span data-i18n="map.legend_gap">Skill to build</span></li>
+  </ul>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="stage" id="stage">
+    <svg class="lines" id="lines" aria-hidden="true"></svg>
+    <div class="cols">
+      <div class="col" id="cK"><h2 data-i18n="map.col_k">1. What you studied</h2></div>
+      <div class="col" id="cS"><h2 data-i18n="map.col_s">2. What you can do</h2></div>
+      <div class="col" id="cR"><h2 data-i18n="map.col_r">3. Jobs</h2></div>
+    </div>
+  </div>
+  <aside class="panel" id="panel" aria-live="polite" aria-label="Details"></aside>
+  <p class="note" data-i18n="map.note">A starting point, not a rule. Employers ask for different things, and a start on a skill is not the same as being good at it. The links are our judgement from common job requirements.</p>
+</div></section>
+</main>
+
+<aside class="author-box" aria-label="About the author">
+  <p class="author-box-line"><strong>Conceptualised, reviewed and published by <a href="/author/siddique-ahamed/" rel="author">Siddique Ahamed</a>.</strong> Drafted with AI assistance.</p>
+  <p class="author-box-note"><a href="/author/siddique-ahamed/">About the author</a> &middot; Found something wrong or outdated? <a href="/about.html#contact">Let us know</a>.</p>
+</aside>
+
+<footer>
+  <div class="footer-links">
+    <a href="/index.html">Home</a><a href="/skills/first-job/desk/">First Job Desk</a><a href="/reports/">Research Reports</a><a href="/about.html">About</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms &amp; Disclaimer</a>
+  </div>
+  <p>© 2026 enaasan.online · Built with care in Hyderabad 🇮🇳</p>
+</footer>
+
+<script src="/theme.js"></script>
+<script src="/js/i18n.js"></script>
+<script src="/skill-map/mechanical/data.js"></script>
+<script src="/skill-map/map.js"></script>
+
+</body>
+</html>
