@@ -24,13 +24,7 @@
 <meta name="twitter:image" content="https://enaasan.online/assets/og-image.jpg" />
 <!-- Canonical -->
 <link rel="canonical" href="https://enaasan.online/privacy.html" />
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-D4QMDFL8XF"></script>
-<script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-D4QMDFL8XF');
-  </script>
+<!-- Google Analytics 4 - loaded only via the cookie consent component (components/cookie-consent.html) -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
@@ -79,6 +73,21 @@
   </style>
 </head>
 <body>
+<script>
+  fetch('/components/cookie-consent.html')
+    .then(r => r.text())
+    .then(html => {
+      const temp = document.createElement('div');
+      temp.innerHTML = html;
+      document.body.insertBefore(temp.firstElementChild, document.body.firstChild);
+      temp.querySelectorAll('script').forEach(oldScript => {
+        const s = document.createElement('script');
+        s.textContent = oldScript.textContent;
+        document.body.appendChild(s);
+      });
+    })
+    .catch(e => console.error('Failed to load cookie consent:', e));
+</script>
 <nav>
 <div class="nav-row1"><a class="nav-logo" href="index.html">en<span>aasan</span></a><a class="nav-back" href="index.html">← Back to home</a></div>
 <div aria-label="Select language" class="lang-switcher" role="group">
@@ -134,7 +143,7 @@
   <div class="prose-section">
     <h2 class="prose-heading">Analytics disclosure</h2>
     <div class="prose-body">
-      <p>enaasan uses Google Analytics 4, operated by Google LLC. By visiting this site, anonymous usage data is sent to Google's servers. Google may process this data in accordance with its own privacy policy, available at <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">policies.google.com/privacy</a>.</p>
+      <p>enaasan uses Google Analytics 4, operated by Google LLC. Google Analytics only loads if you choose "Allow Analytics" in the banner. If you choose "Minimal Tracking" (or have not chosen yet), it does not load and nothing is sent to Google. If you allow it, anonymous usage data is sent to Google's servers. Google may process this data in accordance with its own privacy policy, available at <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">policies.google.com/privacy</a>.</p>
       <p>We use this data solely to understand how the site is being used so we can improve it. We do not sell, share, or monetise this data.</p>
       <p>If you prefer not to be tracked by Google Analytics, you can install the Google Analytics Opt-out Browser Add-on available at <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">tools.google.com/dlpage/gaoptout</a>.</p>
     </div>
