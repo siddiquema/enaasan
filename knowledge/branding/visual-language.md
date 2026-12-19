@@ -2,7 +2,7 @@
 
 ## Colour palette
 
-Matches the live site's existing system exactly — this is not a new palette, it's the documented version of what already exists in every page's `:root` CSS block:
+Matches the live site's existing system exactly — this is not a new palette, it's the documented version of what already exists in every page's `:root` CSS block. The table below is the default dark theme; the light and slate themes, measured contrast ratios and the reusable token files are in `kit/brand-kit.md` §5 and `kit/tokens.css`:
 
 | Token | Hex | Use |
 |---|---|---|
