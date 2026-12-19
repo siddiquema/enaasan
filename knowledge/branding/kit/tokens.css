@@ -1,0 +1,72 @@
+/* enaasan design tokens, v1.0 (December 2026)
+   Source of truth: knowledge/branding/kit/brand-kit.md. Values match the live site
+   (css/theme-styles.css and each page's :root). Import this file in any enaasan product
+   (e.g. WorkSim at app.enaasan.online) instead of copying colours by hand.
+
+   Themes: dark (default), light, slate. Switch with <html data-theme="light|slate">. */
+
+:root,
+[data-theme="dark"] {
+  --night:  #0D1B2A;  /* page background */
+  --ink:    #14273A;  /* secondary surface: footer, panels */
+  --card:   #192F44;  /* cards and sections */
+  --border: #1E3A52;  /* hairlines, dividers */
+  --gold:   #F0A500;  /* accent: links, CTAs, emphasis */
+  --glow:   #FFD166;  /* hover / active for gold */
+  --chalk:  #F2EFE9;  /* primary text */
+  --mist:   #A8C0D4;  /* secondary text */
+  --faint:  #4A6580;  /* decorative only; fails contrast as text (see brand-kit.md §5) */
+  --on-gold: #0D1B2A; /* text on a gold button */
+}
+
+[data-theme="light"] {
+  --night:  #F5F0E8;
+  --ink:    #EBE5DC;
+  --card:   #E2DBCE;
+  --border: #D4CCBF;
+  --gold:   #C8860E;  /* fills and borders only; too light for text on this theme */
+  --glow:   #E0A800;
+  --chalk:  #2A2520;
+  --mist:   #5A5047;
+  --faint:  #8B8179;
+  --on-gold: #2A2520;
+}
+
+[data-theme="slate"] {
+  --night:  #2D3748;
+  --ink:    #374354;
+  --card:   #425062;
+  --border: #4A5A6E;
+  --gold:   #F0A500;
+  --glow:   #FFD166;
+  --chalk:  #F0F4F8;
+  --mist:   #C8D4E0;
+  --faint:  #8A98AC;
+  --on-gold: #0D1B2A;
+}
+
+:root {
+  /* Typography */
+  --font-display: 'Syne', sans-serif;               /* headings, wordmark: 600/700/800 */
+  --font-body:    'DM Sans', sans-serif;            /* body and UI: 400/500/600 */
+  --font-label:   'DM Mono', ui-monospace, monospace; /* eyebrows, tags: 400/500, uppercase */
+
+  --text-hero:    clamp(2.4rem, 8vw, 5.2rem);  /* Syne 800, letter-spacing -0.02em */
+  --text-h2:      clamp(1.6rem, 4vw, 2.4rem);  /* Syne 700, letter-spacing -0.025em */
+  --text-h3:      1.15rem;                     /* Syne 700 */
+  --text-body:    1rem;                        /* DM Sans 400, line-height 1.6 */
+  --text-small:   0.85rem;
+  --text-label:   0.68rem;                     /* DM Mono, uppercase, letter-spacing 0.08–0.1em */
+
+  /* Shape and space */
+  --radius:      14px;   /* cards, panels, callouts */
+  --radius-lg:   22px;   /* large cards, skill maps */
+  --radius-pill: 100px;  /* buttons, chips, language and theme pills */
+  --radius-tag:  4px;    /* small DM Mono tags */
+  --page-max:    1060px; /* content width */
+  --prose-max:   720px;  /* reading width */
+  --gutter:      24px;   /* side padding; 20px under 560px */
+}
+
+/* Fonts (free, SIL Open Font License):
+   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"> */

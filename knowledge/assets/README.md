@@ -13,7 +13,7 @@ Shared visual assets — logos, diagrams, illustrations, icons — used across k
 | `illustrations/` | Illustration assets, once an illustration style is established (see `branding/visual-language.md`) |
 | `icons/` | Icon assets for use in Checklists, Knowledge Cards, and similar structured content |
 
-All four subfolders are currently empty (each holds only a `.gitkeep` placeholder) — no visual assets have been created for this layer yet.
+`logos/` holds the brand kit logo set (wordmark and icon SVGs with outlined lettering, plus PNG exports in `logos/png/`), built by `scripts/build-brand-logos.py`; usage rules are in `branding/kit/brand-kit.md` §4. `diagrams/` holds the gig-work skill pyramid. `illustrations/` and `icons/` are still empty.
 
 ## Naming Convention
 
