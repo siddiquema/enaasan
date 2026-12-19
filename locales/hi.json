@@ -692,5 +692,18 @@
   "faq.q31.question": "अपनी पसंद थोपे बिना बच्चे के करियर फैसले में उसका साथ कैसे दूँ?",
   "faq.q31.answer": "कम से कम शुरुआत में, सलाह देने से ज़्यादा पूछें — \"तुम्हें इसमें क्या अच्छा लगता है?\" यह सवाल आपकी अपनी राय बताने से ज़्यादा बताता है। अपनी चिंताएँ ईमानदारी से साझा करें, पर उन्हें आखिरी फैसला नहीं, कई पहलुओं में से एक की तरह रखें। जो फैसले छात्र सच में साझेदारी से लेते हैं, वे थोपे गए फैसलों से ज़्यादा लगन से निभाए जाते हैं।",
   "faq.q32.question": "मेरा बच्चा कुछ नॉन-ट्रेडिशनल (आर्ट्स, स्पोर्ट्स, content creation) करना चाहता है। क्या मुझे चिंता करनी चाहिए?",
-  "faq.q32.answer": "क्षेत्र के नाम की चिंता कम करें और यह देखें कि क्या कोई व्यावहारिक योजना है — कमाई की संभावना, स्किल बनाने का रास्ता, और plan A न चले तो विकल्प। नॉन-ट्रेडिशनल क्षेत्र अब काफी परिपक्व हो चुके हैं और उनमें साफ दिखने वाली करियर की सीढ़ियाँ हैं; सही सवाल यह नहीं कि \"क्या यह असली करियर है\", बल्कि यह है कि \"योजना क्या है\"।"
+  "faq.q32.answer": "क्षेत्र के नाम की चिंता कम करें और यह देखें कि क्या कोई व्यावहारिक योजना है — कमाई की संभावना, स्किल बनाने का रास्ता, और plan A न चले तो विकल्प। नॉन-ट्रेडिशनल क्षेत्र अब काफी परिपक्व हो चुके हैं और उनमें साफ दिखने वाली करियर की सीढ़ियाँ हैं; सही सवाल यह नहीं कि \"क्या यह असली करियर है\", बल्कि यह है कि \"योजना क्या है\"।",
+  "map.title": "From what you studied to the job you want",
+  "map.body": "Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.",
+  "map.privacy": "Runs in your browser. Your selections stay on this device.",
+  "map.tour": "Guided tour",
+  "map.clear": "Clear my subjects",
+  "map.pres": "Presentation mode",
+  "map.legend_known": "Subject you have studied",
+  "map.legend_have": "Skill you have a start on",
+  "map.legend_gap": "Skill to build",
+  "map.col_k": "1. What you studied",
+  "map.col_s": "2. What you can do",
+  "map.col_r": "3. Jobs",
+  "map.note": "A starting point, not a rule. Employers ask for different things, and a start on a skill is not the same as being good at it. The links are our judgement from common job requirements."
 }

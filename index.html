@@ -461,7 +461,32 @@
 <div class="hero-arrow">↓</div>
 </section>
 
+<!-- ── Survey card: hidden until 28 Nov 2026 (IST). Remove when the survey closes. ── -->
+<aside id="surveyCard" hidden aria-labelledby="surveyCardTitle" style="max-width: 640px; margin: 0 auto 32px; padding: 0 24px;">
+<div style="background: var(--ink); border: 1px solid var(--gold); border-radius: 22px; padding: 26px 24px; text-align: center;">
+<p style="font-family: 'DM Mono', monospace; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mist); margin-bottom: 10px;">18 or older · Anonymous · Three minutes</p>
+<h2 id="surveyCardTitle" style="font-family: 'Syne', sans-serif; font-size: 1.35rem; line-height: 1.25; color: var(--chalk); margin-bottom: 10px;">Tell us how it really is</h2>
+<p style="font-size: 0.95rem; color: var(--mist); margin-bottom: 18px;">Studying, job hunting or in your first job? Answer a short survey. We will publish a summary of what people say.</p>
+<a href="survey/" style="display: inline-flex; align-items: center; min-height: 44px; padding: 10px 28px; border-radius: 100px; background: var(--gold); color: #0D1B2A; font-weight: 600; text-decoration: none;">Take the survey →</a>
+</div>
+</aside>
+<script>
+  if (Date.now() >= Date.parse('2026-11-28T00:00:00+05:30')) document.getElementById('surveyCard').hidden = false;
+</script>
+
 <!-- ── Guidance Disclaimer ──────────────────────────────────────────────── -->
+<!-- ── What's new: edit this list when something new is published ── -->
+<section class="section reveal" id="whats-new" aria-labelledby="whatsNewTitle" style="padding-top: 48px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.05);">
+<div style="max-width: 1060px; margin: 0 auto;">
+<h2 id="whatsNewTitle" class="section-heading" style="font-size: clamp(1.3rem, 3vw, 1.6rem); margin-bottom: 16px;">What's new</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;">
+<a href="skill-map/" style="display:block;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--chalk);"><span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);">December 2026</span><strong style="display:block;font-family:'Syne',sans-serif;font-size:1.1rem;margin:6px 0 4px;">Skills maps for 12 branches</strong><span style="display:block;font-size:.92rem;color:var(--mist);">Select what you studied, pick a job and see which skills you already have a start on and which are gaps. IT, engineering, business, commerce and health.</span></a>
+<a href="skills/first-job/desk/" style="display:block;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--chalk);"><span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);">Free tools</span><strong style="display:block;font-family:'Syne',sans-serif;font-size:1.1rem;margin:6px 0 4px;">First Job Desk</strong><span style="display:block;font-size:.92rem;color:var(--mist);">Free tools for your first job, including working out your in-hand pay from an offer and comparing two offers.</span></a>
+<a href="reports/" style="display:block;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--chalk);"><span style="font-family:'DM Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mist);">Research</span><strong style="display:block;font-family:'Syne',sans-serif;font-size:1.1rem;margin:6px 0 4px;">Research reports</strong><span style="display:block;font-size:.92rem;color:var(--mist);">Three reports on who India graduates, the career choice gap and the path from degree to payroll.</span></a>
+</div>
+<p style="margin-top: 16px; font-size: 0.95rem; color: var(--mist);">Looking for something else? <a href="sitemap.html" style="color: var(--chalk); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px;">See every page on the site map</a>.</p>
+</div>
+</section>
 <div id="disclaimer-container" style="max-width: 1060px; margin: 0 auto; padding: 0 24px;"></div>
 <script>
   fetch('/components/guidance-disclaimer.html')
@@ -495,6 +520,7 @@
 <span>→</span>
 </a>
 <p style="margin-top: 22px; font-size: 0.95rem; color: var(--mist);"><strong style="color: var(--chalk);">New, and free:</strong> <a href="skills/first-job/desk/" style="color: var(--chalk); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px;">First Job Desk</a>. A mock interview that shows you the interviewer's notes, an offer letter decoder, and a guide to your first 180 days at work.</p>
+<p style="margin-top: 12px; font-size: 0.95rem; color: var(--mist);"><strong style="color: var(--chalk);">18 or older?</strong> <a href="survey/" style="color: var(--chalk); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px;">Take a three-minute anonymous survey</a> about studying, job hunting or your first job.</p>
 </div>
 </section>
 <!-- ── Skills Hub ──────────────────────────────────────────── -->
@@ -646,7 +672,7 @@
 <a data-i18n="nav.about" href="about.html">About</a>
 <a data-i18n="nav.contact" href="about.html#contact">Contact</a>
 <a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms &amp; Disclaimer</a>
+<a href="terms.html">Terms &amp; Disclaimer</a><a href="sitemap.html">Site map</a>
 </div>
 <p class="footer-copy" data-i18n="footer.copyright">© 2026 enaasan.online · Built with care in Hyderabad 🇮🇳</p>
 </footer>

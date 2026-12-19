@@ -692,5 +692,18 @@
   "faq.q31.question": "என் விருப்பங்களைத் திணிக்காமல் என் குழந்தையின் தொழில் முடிவை எப்படி ஆதரிப்பது?",
   "faq.q31.answer": "குறைந்தபட்சம் தொடக்கத்தில், அறிவுரை சொல்வதை விட அதிகம் கேளுங்கள் — \"இதில் உனக்கு என்ன பிடிக்கிறது?\" என்ற கேள்வி, உங்கள் சொந்தக் கருத்தைச் சொல்வதை விட அதிகம் உணர்த்தும். உங்கள் கவலைகளை நேர்மையாகப் பகிருங்கள், ஆனால் அவற்றை இறுதித் தீர்ப்பாக அல்லாமல் பல கருத்துகளில் ஒன்றாக முன்வையுங்கள். மாணவர் உண்மையாகப் பங்கேற்று எடுத்த முடிவுகள், மேலிருந்து திணிக்கப்பட்டவற்றை விட அதிக அர்ப்பணிப்புடன் பின்பற்றப்படுகின்றன.",
   "faq.q32.question": "என் குழந்தை பாரம்பரியம் அல்லாத துறையை (கலை, விளையாட்டு, content creation) தேர்வு செய்ய விரும்புகிறது. நான் கவலைப்பட வேண்டுமா?",
-  "faq.q32.answer": "துறையின் பெயரைப் பற்றிக் கவலைப்படுவதை விட, யதார்த்தமான திட்டம் இருக்கிறதா என்று பாருங்கள் — வருமான வாய்ப்பு, திறன் வளர்க்கும் பாதை, plan A வேலை செய்யாவிட்டால் மாற்று வழி. பாரம்பரியம் அல்லாத துறைகள் கணிசமாக முதிர்ச்சி அடைந்துவிட்டன; இப்போது தெளிவான தொழில் ஏணிகள் அவற்றில் உள்ளன. சரியான கேள்வி \"இது உண்மையான தொழிலா\" என்பதல்ல, \"திட்டம் என்ன\" என்பதே."
+  "faq.q32.answer": "துறையின் பெயரைப் பற்றிக் கவலைப்படுவதை விட, யதார்த்தமான திட்டம் இருக்கிறதா என்று பாருங்கள் — வருமான வாய்ப்பு, திறன் வளர்க்கும் பாதை, plan A வேலை செய்யாவிட்டால் மாற்று வழி. பாரம்பரியம் அல்லாத துறைகள் கணிசமாக முதிர்ச்சி அடைந்துவிட்டன; இப்போது தெளிவான தொழில் ஏணிகள் அவற்றில் உள்ளன. சரியான கேள்வி \"இது உண்மையான தொழிலா\" என்பதல்ல, \"திட்டம் என்ன\" என்பதே.",
+  "map.title": "From what you studied to the job you want",
+  "map.body": "Select the subjects you have studied. Pick a job. See which skills you already have a start on, and which ones you still need to build.",
+  "map.privacy": "Runs in your browser. Your selections stay on this device.",
+  "map.tour": "Guided tour",
+  "map.clear": "Clear my subjects",
+  "map.pres": "Presentation mode",
+  "map.legend_known": "Subject you have studied",
+  "map.legend_have": "Skill you have a start on",
+  "map.legend_gap": "Skill to build",
+  "map.col_k": "1. What you studied",
+  "map.col_s": "2. What you can do",
+  "map.col_r": "3. Jobs",
+  "map.note": "A starting point, not a rule. Employers ask for different things, and a start on a skill is not the same as being good at it. The links are our judgement from common job requirements."
 }
