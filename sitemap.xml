@@ -177,6 +177,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Careers: Build your own business guide -->
+  <url>
+    <loc>https://enaasan.online/start-a-business/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Research Reports -->
   <url>
     <loc>https://enaasan.online/reports/</loc>
