@@ -25,7 +25,16 @@
     "resign",
     "deadline",
     "feedback",
-    "fresher"
+    "fresher",
+    "sample offer letter",
+    "offer letter format",
+    "what to check in offer letter",
+    "PF",
+    "gratuity",
+    "joining bonus",
+    "service agreement",
+    "background verification",
+    "fake offer letter"
   ],
   "questions_it_answers": [
     "How do I prepare for a job interview?",
@@ -39,7 +48,10 @@
     "How do I talk to my manager?",
     "What should I do if I miss a deadline?",
     "Should I resign from my first job?",
-    "How do I handle my probation review?"
+    "How do I handle my probation review?",
+    "What does a sample offer letter look like?",
+    "What should I check in my offer letter before signing?",
+    "How do I know if an offer letter is fake?"
   ],
   "related_publications": [
     "guide-001-first-job",
