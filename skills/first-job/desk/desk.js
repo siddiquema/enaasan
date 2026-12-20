@@ -99,7 +99,7 @@
       else if (e.key === 'ArrowLeft') selectTab(tabs[(i + tabs.length - 1) % tabs.length], true);
     });
   });
-  var hashTab = { '#offer': 'tab-offer', '#days': 'tab-days', '#interview': 'tab-interview' }[location.hash];
+  var hashTab = { '#offer': 'tab-offer', '#offer-sample': 'tab-offer', '#days': 'tab-days', '#interview': 'tab-interview' }[location.hash];
   if (hashTab) selectTab(document.getElementById(hashTab), false);
 
   /* ---------- 01 mock interview ---------- */
@@ -409,6 +409,20 @@
     }
     var out = el('div', { class: 'card card-note', 'aria-live': 'polite' });
 
+    /* #offer-sample: fill in the figures from the sample offer letter (sample-offer-letter/) */
+    var SAMPLE = { ctc: 419000, employerPf: 21600, gratuity: 8658, insurance: 7342, variable: 32400, oneTime: 25000,
+                   employeePf: 1800, profTax: 200 };
+    var sampleNote = el('div', { class: 'card card-note', hidden: true },
+      el('p', { text: 'These are the numbers from the sample offer letter of a made-up company. Clear them to enter your own.' }),
+      el('div', { class: 'btn-row' },
+        el('a', { class: 'btn', href: 'sample-offer-letter/', text: 'Back to the sample letter' }),
+        el('button', { class: 'btn btn-quiet', type: 'button', text: 'Clear the sample numbers', onclick: function () {
+          Object.keys(inputs).forEach(function (k) { inputs[k].value = ''; });
+          sampleNote.hidden = true; calc(); inputs.ctc.focus();
+        } })
+      )
+    );
+    offerApp.appendChild(sampleNote);
     offerApp.appendChild(el('div', { class: 'card' },
       el('p', { class: 'label', text: 'Step 1 · From the salary table (yearly figures)' }),
       el('div', { class: 'field-grid' }, OFFER_FIELDS.annual.map(field))
@@ -502,6 +516,10 @@
       if (!val('otherDed')) {
         out.appendChild(el('p', { class: 'fineprint', text: 'You have not entered income tax. If your yearly income is taxable, your in-hand will be lower than this.' }));
       }
+    }
+    if (location.hash === '#offer-sample') {
+      Object.keys(SAMPLE).forEach(function (k) { inputs[k].value = SAMPLE[k].toLocaleString('en-IN'); });
+      sampleNote.hidden = false;
     }
     calc();
   }
