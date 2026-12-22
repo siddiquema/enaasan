@@ -108,3 +108,29 @@
   .theme-switcher { gap: 0.2rem; }
   .theme-pill { width: 22px; height: 22px; }
 }
+
+/* ── Light theme: top navigation bar ──
+   Many pages give the nav a fixed navy background while the logo's
+   "en" uses var(--chalk), which turns dark brown in light theme and
+   disappears. Give the nav the light page colour instead, as the
+   newer pages already do. */
+[data-theme="light"] body > nav {
+  background: rgba(245, 240, 232, 0.94);
+  border-bottom-color: var(--border);
+}
+
+/* Light theme: darker gold so nav text stays readable on cream
+   (#C8860E on #F5F0E8 is only 2.7:1). */
+[data-theme="light"] body > nav .nav-logo span { color: #9A6400; }
+[data-theme="light"] .nav-cta { color: #1A1410; }
+[data-theme="light"] .lang-pill {
+  color: #8A5A00;
+  border-color: rgba(138, 90, 0, 0.45);
+}
+[data-theme="light"] .lang-pill:hover,
+[data-theme="light"] .lang-pill.active,
+[data-theme="light"] .lang-pill[aria-pressed="true"] {
+  color: #7A5000;
+  border-color: #8A5A00;
+  background: rgba(200, 134, 14, 0.15);
+}
