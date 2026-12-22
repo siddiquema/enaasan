@@ -47,10 +47,10 @@
 <style>
     /* ── Tokens ─────────────────────────────────── */
     :root {
-      --science:  #4A9EFF;
-      --medical:  #3FC98A;
-      --commerce: #F0A500;
-      --arts:     #E07BFF;
+      --science:  var(--c-blue);
+      --medical:  var(--c-green);
+      --commerce: var(--gold);
+      --arts:     var(--c-purple);
       --radius:   14px;
       --radius-lg:22px;
     }
@@ -314,7 +314,7 @@
       border-left: 2px solid;
     }
     .college-reality.good {
-      color: #3FC98A; border-color: #3FC98A;
+      color: var(--c-green); border-color: var(--c-green);
       background: rgba(63,201,138,0.06);
     }
     .college-reality.neutral {
@@ -322,7 +322,7 @@
       background: rgba(240,165,0,0.06);
     }
     .college-reality.caution {
-      color: #FF8C42; border-color: #FF8C42;
+      color: var(--c-orange); border-color: var(--c-orange);
       background: rgba(255,140,66,0.06);
     }
 
@@ -466,8 +466,8 @@
     .share-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
     .share-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; padding: 9px 18px; border-radius: 100px; border: 1px solid var(--border); transition: transform 0.15s, border-color 0.18s; text-decoration: none; }
     .share-btn:hover { transform: translateY(-1px); }
-    .share-btn.whatsapp { color: #25D366; border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
-    .share-btn.linkedin { color: #0A66C2; border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
+    .share-btn.whatsapp { color: var(--c-green); border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
+    .share-btn.linkedin { color: var(--c-blue); border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
     .share-btn.twitter  { color: var(--chalk); border-color: var(--border); background: rgba(255,255,255,0.04); }
     .share-btn.email    { color: var(--gold); border-color: rgba(240,165,0,0.3); background: rgba(240,165,0,0.06); }
 
@@ -520,12 +520,12 @@
 <!-- ── Stream filter ─────────────────────────────── -->
 <p class="filter-label">Filter by your stream</p>
 <div class="filter-row" id="filterRow">
-<button class="filter-btn active" data-filter="all" data-i18n="after12.filter.all" onclick="setFilter(this,'all')" style="--fc:#F2EFE9; --fc-rgb:242,239,233">🔭 All streams</button>
-<button class="filter-btn" data-filter="science" data-i18n="after12.filter.pcm" onclick="setFilter(this,'science')" style="--fc:#4A9EFF; --fc-rgb:74,158,255">⚛️ Science (PCM)</button>
-<button class="filter-btn" data-filter="medical" data-i18n="after12.filter.pcb" onclick="setFilter(this,'medical')" style="--fc:#3FC98A; --fc-rgb:63,201,138">🧬 Science (PCB)</button>
-<button class="filter-btn" data-filter="commerce" data-i18n="after12.filter.commerce" onclick="setFilter(this,'commerce')" style="--fc:#F0A500; --fc-rgb:240,165,0">📈 Commerce</button>
-<button class="filter-btn" data-filter="arts" data-i18n="after12.filter.arts" onclick="setFilter(this,'arts')" style="--fc:#E07BFF; --fc-rgb:224,123,255">🎭 Arts &amp; Humanities</button>
-<button class="filter-btn" data-filter="defence" data-i18n="after12.filter.defence" onclick="setFilter(this,'defence')" style="--fc:#FF8C42; --fc-rgb:255,140,66">🎖️ Defence</button>
+<button class="filter-btn active" data-filter="all" data-i18n="after12.filter.all" onclick="setFilter(this,'all')" style="--fc:var(--chalk); --fc-rgb:128,128,128">🔭 All streams</button>
+<button class="filter-btn" data-filter="science" data-i18n="after12.filter.pcm" onclick="setFilter(this,'science')" style="--fc:var(--c-blue); --fc-rgb:74,158,255">⚛️ Science (PCM)</button>
+<button class="filter-btn" data-filter="medical" data-i18n="after12.filter.pcb" onclick="setFilter(this,'medical')" style="--fc:var(--c-green); --fc-rgb:63,201,138">🧬 Science (PCB)</button>
+<button class="filter-btn" data-filter="commerce" data-i18n="after12.filter.commerce" onclick="setFilter(this,'commerce')" style="--fc:var(--gold); --fc-rgb:240,165,0">📈 Commerce</button>
+<button class="filter-btn" data-filter="arts" data-i18n="after12.filter.arts" onclick="setFilter(this,'arts')" style="--fc:var(--c-purple); --fc-rgb:224,123,255">🎭 Arts &amp; Humanities</button>
+<button class="filter-btn" data-filter="defence" data-i18n="after12.filter.defence" onclick="setFilter(this,'defence')" style="--fc:var(--c-orange); --fc-rgb:255,140,66">🎖️ Defence</button>
 </div>
 <!-- ═══════════════════════════════════════════════
        SECTION 1 — ENTRANCE EXAMS
@@ -889,7 +889,7 @@ const EXAMS = [
     streams: ['science'],
     name: 'JEE Main',
     fullname: 'Joint Entrance Examination — Main',
-    color: '#4A9EFF', rgb: '74,158,255',
+    color: 'var(--c-blue)', rgb: '74,158,255',
     tagline: 'Gateway to NITs, IIITs, and CFTIs across India. One of India\'s most-attempted engineering entrance exams.',
     difficulty: 'High',
     seats: '~50,000 seats across NITs & IIITs',
@@ -908,7 +908,7 @@ const EXAMS = [
     streams: ['science'],
     name: 'JEE Advanced',
     fullname: 'Joint Entrance Examination — Advanced',
-    color: '#4A9EFF', rgb: '74,158,255',
+    color: 'var(--c-blue)', rgb: '74,158,255',
     tagline: 'The gateway to IITs. Only the top 2.5 lakh JEE Main qualifiers can appear.',
     difficulty: 'Very High',
     seats: '~17,000 seats across 23 IITs',
@@ -927,7 +927,7 @@ const EXAMS = [
     streams: ['science'],
     name: 'TS / AP EAMCET',
     fullname: 'Engineering, Agriculture & Medical Common Entrance Test',
-    color: '#4A9EFF', rgb: '74,158,255',
+    color: 'var(--c-blue)', rgb: '74,158,255',
     tagline: 'State-level gateway for engineering and agriculture seats in Telangana and Andhra Pradesh colleges.',
     difficulty: 'Moderate',
     seats: '~1.5 lakh+ engineering seats in TS/AP',
@@ -946,7 +946,7 @@ const EXAMS = [
     streams: ['science'],
     name: 'BITSAT',
     fullname: 'Birla Institute of Technology & Science Admission Test',
-    color: '#4A9EFF', rgb: '74,158,255',
+    color: 'var(--c-blue)', rgb: '74,158,255',
     tagline: 'Admission to BITS Pilani, Hyderabad, and Goa — among India\'s best private technical universities.',
     difficulty: 'High',
     seats: '~2,000 seats across BITS campuses',
@@ -965,7 +965,7 @@ const EXAMS = [
     streams: ['medical'],
     name: 'NEET-UG',
     fullname: 'National Eligibility cum Entrance Test — Undergraduate',
-    color: '#3FC98A', rgb: '63,201,138',
+    color: 'var(--c-green)', rgb: '63,201,138',
     tagline: 'The single national gateway for MBBS, BDS, BAMS, BHMS, and B.V.Sc admissions across India.',
     difficulty: 'Very High',
     seats: '~1.08 lakh MBBS seats (govt + private)',
@@ -984,7 +984,7 @@ const EXAMS = [
     streams: ['medical'],
     name: 'TS / AP EAMCET (BiPC)',
     fullname: 'EAMCET — Agriculture & Medical stream',
-    color: '#3FC98A', rgb: '63,201,138',
+    color: 'var(--c-green)', rgb: '63,201,138',
     tagline: 'State-level entrance for B.Pharm, B.Sc. Agriculture, Nursing, and allied health courses in TS/AP.',
     difficulty: 'Moderate',
     seats: 'Thousands of seats in Pharma, Agri, Nursing',
@@ -1003,7 +1003,7 @@ const EXAMS = [
     streams: ['commerce', 'arts', 'science', 'medical'],
     name: 'CUET',
     fullname: 'Common University Entrance Test',
-    color: '#F0A500', rgb: '240,165,0',
+    color: 'var(--gold)', rgb: '240,165,0',
     tagline: 'Central admission gateway for undergraduate courses in 250+ central and participating universities including Delhi University, JNU, BHU.',
     difficulty: 'Moderate',
     seats: 'Lakhs of seats across universities',
@@ -1022,7 +1022,7 @@ const EXAMS = [
     streams: ['commerce', 'arts'],
     name: 'CLAT',
     fullname: 'Common Law Admission Test',
-    color: '#E07BFF', rgb: '224,123,255',
+    color: 'var(--c-purple)', rgb: '224,123,255',
     tagline: 'National gateway to the 25 National Law Universities (NLUs) — India\'s premier law schools.',
     difficulty: 'Moderate–High',
     seats: '~2,500 seats across 25 NLUs',
@@ -1041,7 +1041,7 @@ const EXAMS = [
     streams: ['arts'],
     name: 'NID / UCEED / NIFT',
     fullname: 'National Institute of Design / UCEED / Fashion Technology',
-    color: '#E07BFF', rgb: '224,123,255',
+    color: 'var(--c-purple)', rgb: '224,123,255',
     tagline: 'India\'s premier design school entrance exams for product design, communication design, fashion, and more.',
     difficulty: 'High (creative aptitude)',
     seats: '~500–1000 seats across NID, IIT design programs, NIFT campuses',
@@ -1060,7 +1060,7 @@ const EXAMS = [
     streams: ['commerce'],
     name: 'CA Foundation',
     fullname: 'Chartered Accountancy — Foundation Exam (ICAI)',
-    color: '#F0A500', rgb: '240,165,0',
+    color: 'var(--gold)', rgb: '240,165,0',
     tagline: 'The first step toward becoming a Chartered Accountant — one of India\'s most respected and well-paid professional qualifications.',
     difficulty: 'Moderate',
     seats: 'Open registration — no seat limit',
@@ -1079,7 +1079,7 @@ const EXAMS = [
     streams: ['science', 'medical', 'commerce', 'arts', 'defence'],
     name: 'NDA Exam',
     fullname: 'National Defence Academy & Naval Academy Examination',
-    color: '#FF8C42', rgb: '255,140,66',
+    color: 'var(--c-orange)', rgb: '255,140,66',
     tagline: 'The primary gateway to become an officer in the Indian Army, Navy, or Air Force directly after Class 12.',
     difficulty: 'High',
     seats: '~400 seats per cycle (2 cycles per year)',
@@ -1098,7 +1098,7 @@ const EXAMS = [
     streams: ['science', 'defence'],
     name: 'TES / Army Technical Entry',
     fullname: 'Technical Entry Scheme — Indian Army',
-    color: '#FF8C42', rgb: '255,140,66',
+    color: 'var(--c-orange)', rgb: '255,140,66',
     tagline: 'Direct officer entry into the Indian Army Corps of Engineers, Signals, and EME for PCM students — no entrance exam, purely merit-based on Class 12 marks.',
     difficulty: 'Merit-based (Class 12 PCM)',
     seats: '~90 seats per cycle (2 cycles per year)',
@@ -1117,7 +1117,7 @@ const EXAMS = [
     streams: ['science', 'medical', 'commerce', 'arts', 'defence'],
     name: 'Indian Coast Guard',
     fullname: 'Indian Coast Guard Navik & Yantrik Entry',
-    color: '#FF8C42', rgb: '255,140,66',
+    color: 'var(--c-orange)', rgb: '255,140,66',
     tagline: 'Entry-level positions in the Indian Coast Guard as Navik (General Duty / Domestic Branch) or Yantrik (technical roles).',
     difficulty: 'Moderate',
     seats: 'Varies by notification (200–500 per batch)',
@@ -1136,7 +1136,7 @@ const EXAMS = [
     streams: ['science', 'defence'],
     name: 'AFCAT',
     fullname: 'Air Force Common Admission Test',
-    color: '#FF8C42', rgb: '255,140,66',
+    color: 'var(--c-orange)', rgb: '255,140,66',
     tagline: 'Entry into the Indian Air Force as a commissioned officer — Flying, Technical, and Ground Duty branches.',
     difficulty: 'High',
     seats: '~250–300 seats per cycle',
@@ -1155,7 +1155,7 @@ const EXAMS = [
     streams: ['commerce'],
     name: 'IPM Aptitude Test',
     fullname: 'Integrated Programme in Management — Aptitude Test (IIM)',
-    color: '#F0A500', rgb: '240,165,0',
+    color: 'var(--gold)', rgb: '240,165,0',
     tagline: 'Direct entry into 5-year BBA+MBA integrated programme at IIM Indore, IIM Rohtak, and other IIMs.',
     difficulty: 'High',
     seats: '~150–200 seats per IIM offering this programme',

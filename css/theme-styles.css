@@ -15,7 +15,15 @@
   --glow:    #FFD166;
   --chalk:   #F2EFE9;
   --mist:    #A8C0D4;
-  --faint:   #4A6580;
+  --faint:   #8DA3B8;
+  --on-gold: #0D1B2A;
+  --c-blue: #59A6FF;
+  --c-green: #3FC98A;
+  --c-orange: #FF8C42;
+  --c-purple: #E07BFF;
+  --c-red: #EE8879;
+  --c-green2: #40BB73;
+  --c-amber: #FFB347;
 }
 
 /* ── Theme: Light ── */
@@ -24,11 +32,19 @@
   --ink:     #EBE5DC;
   --card:    #E2DBCE;
   --border:  #D4CCBF;
-  --gold:    #C8860E;
-  --glow:    #E0A800;
+  --gold:    #6A4500;
+  --glow:    #8A5A00;
   --chalk:   #2A2520;
-  --mist:    #5A5047;
-  --faint:   #8B8179;
+  --mist:    #4F463E;
+  --faint:   #62584F;
+  --on-gold: #FFFFFF;
+  --c-blue: #0054B5;
+  --c-green: #1C6342;
+  --c-orange: #993C00;
+  --c-purple: #9100BD;
+  --c-red: #A92916;
+  --c-green2: #22633D;
+  --c-amber: #7F4B00;
 }
 
 /* ── Theme: Soft Slate ── */
@@ -37,11 +53,19 @@
   --ink:     #374354;
   --card:    #425062;
   --border:  #4A5A6E;
-  --gold:    #F0A500;
-  --glow:    #FFD166;
+  --gold:    #FFD98A;
+  --glow:    #FFE4AE;
   --chalk:   #F0F4F8;
-  --mist:    #C8D4E0;
-  --faint:   #8A98AC;
+  --mist:    #D2DCE6;
+  --faint:   #C9D3DE;
+  --on-gold: #1A2230;
+  --c-blue: #B0D5FF;
+  --c-green: #93E1BD;
+  --c-orange: #FFC7A3;
+  --c-purple: #F1C2FF;
+  --c-red: #F7C8C2;
+  --c-green2: #A0DFBA;
+  --c-amber: #FFD79E;
 }
 
 /* ── Theme Switcher UI ── */
@@ -119,18 +143,13 @@
   border-bottom-color: var(--border);
 }
 
-/* Light theme: darker gold so nav text stays readable on cream
-   (#C8860E on #F5F0E8 is only 2.7:1). */
-[data-theme="light"] body > nav .nav-logo span { color: #9A6400; }
-[data-theme="light"] .nav-cta { color: #1A1410; }
-[data-theme="light"] .lang-pill {
-  color: #8A5A00;
-  border-color: rgba(138, 90, 0, 0.45);
-}
-[data-theme="light"] .lang-pill:hover,
-[data-theme="light"] .lang-pill.active,
-[data-theme="light"] .lang-pill[aria-pressed="true"] {
-  color: #7A5000;
-  border-color: #8A5A00;
-  background: rgba(200, 134, 14, 0.15);
+
+/* Language pills follow the theme's gold so they stay readable */
+.lang-pill { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 50%, transparent); }
+.lang-pill:hover,
+.lang-pill.active,
+.lang-pill[aria-pressed="true"] {
+  color: var(--gold);
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 15%, transparent);
 }

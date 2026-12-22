@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <link href="../../../css/lang-styles.css" rel="stylesheet"/>
 <style>
-    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#4A6580;--radius:14px;--radius-lg:22px; }
+    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#8DA3B8;--radius:14px;--radius-lg:22px; }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{background:var(--night);color:var(--chalk);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -46,19 +46,19 @@
     .prose-body em{color:var(--chalk);font-style:normal}
     .highlight-box{margin:32px 0;padding:28px;border-left:3px solid var(--gold);background:rgba(240,165,0,0.08);border-radius:0 var(--radius) var(--radius) 0}
     .highlight-box strong{display:block;margin-bottom:12px;color:var(--gold)}
-    .mission{margin:32px 0;padding:28px;background:rgba(25,47,68,0.6);border:1px solid var(--border);border-radius:var(--radius)}
+    .mission{margin:32px 0;padding:28px;background:color-mix(in srgb, var(--card) 60%, transparent);border:1px solid var(--border);border-radius:var(--radius)}
     .mission-title{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:var(--chalk);margin-bottom:12px}
     .mission-body{font-size:0.95rem;line-height:1.75;color:var(--mist)}
-    .code-block{background:rgba(0,0,0,0.3);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:24px 0;font-family:'DM Mono',monospace;font-size:0.85rem;color:var(--mist);line-height:1.6;overflow-x:auto}
+    .code-block{background:color-mix(in srgb, var(--night) 60%, transparent);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin:24px 0;font-family:'DM Mono',monospace;font-size:0.85rem;color:var(--mist);line-height:1.6;overflow-x:auto}
     .categories-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:20px 0}
-    .category-item{padding:10px 14px;background:rgba(25,47,68,0.6);border:1px solid var(--border);border-radius:var(--radius);font-size:0.92rem;color:var(--mist)}
+    .category-item{padding:10px 14px;background:color-mix(in srgb, var(--card) 60%, transparent);border:1px solid var(--border);border-radius:var(--radius);font-size:0.92rem;color:var(--mist)}
     .tools-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:0.92rem}
     .tools-table th,.tools-table td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--border)}
-    .tools-table th{background:rgba(25,47,68,0.6);font-weight:600;color:var(--chalk)}
+    .tools-table th{background:color-mix(in srgb, var(--card) 60%, transparent);font-weight:600;color:var(--chalk)}
     .tools-table td{color:var(--mist)}
     .divider{height:1px;background:var(--border);margin:52px 0}
     .nav-cards{display:flex;gap:12px;margin-top:48px;padding-top:48px;border-top:1px solid var(--border)}
-    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(25,47,68,0.6);transition:all 0.2s ease;cursor:pointer}
+    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:color-mix(in srgb, var(--card) 60%, transparent);transition:all 0.2s ease;cursor:pointer}
     .nav-card:hover{border-color:var(--gold);background:rgba(25,47,68,1)}
     .nav-card-label{font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
     .nav-card-title{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--chalk);display:flex;align-items:center;gap:8px}
