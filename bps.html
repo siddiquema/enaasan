@@ -46,11 +46,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <style>
     :root {
-      --bps:      #3FC98A;
-      --kpo:      #4A9EFF;
-      --lpo:      #E07BFF;
-      --fin:      #FFB347;
-      --hr:       #FF8C42;
+      --bps:      var(--c-green);
+      --kpo:      var(--c-blue);
+      --lpo:      var(--c-purple);
+      --fin:      var(--c-amber);
+      --hr:       var(--c-orange);
       --radius:   14px;
       --radius-lg:22px;
     }
@@ -183,7 +183,7 @@
     }
     .spectrum-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+      box-shadow: 0 12px 32px color-mix(in srgb, var(--night) 60%, transparent);
     }
     .spectrum-icon { font-size: 1.8rem; margin-bottom: 12px; display: block; }
     .spectrum-type {
@@ -533,8 +533,8 @@
     .share-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
     .share-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; padding: 9px 18px; border-radius: 100px; border: 1px solid var(--border); transition: transform 0.15s, border-color 0.18s; text-decoration: none; }
     .share-btn:hover { transform: translateY(-1px); }
-    .share-btn.whatsapp { color: #25D366; border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
-    .share-btn.linkedin { color: #0A66C2; border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
+    .share-btn.whatsapp { color: var(--c-green); border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
+    .share-btn.linkedin { color: var(--c-blue); border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
     .share-btn.twitter  { color: var(--chalk); border-color: var(--border); background: rgba(255,255,255,0.04); }
     .share-btn.email    { color: var(--gold); border-color: rgba(240,165,0,0.3); background: rgba(240,165,0,0.06); }
 
@@ -1061,7 +1061,7 @@
 const ROLES_DATA = [
   {
     name: 'Customer Service Representative (Voice)',
-    segment: 'BPS Voice', segColor: '#3FC98A', segRgb: '63,201,138',
+    segment: 'BPS Voice', segColor: 'var(--c-green)', segRgb: '63,201,138',
     salary: '₹1.8–4 LPA (international process up to ₹5.5 LPA)',
     must: ['Clear spoken English (neutral or near-neutral accent for international)', 'Active listening and empathy', 'Problem-solving under pressure', 'Basic computer navigation speed', 'Shift flexibility including nights'],
     good: ['CRM software (Salesforce, Zendesk)', 'Upselling and cross-selling aptitude', 'Second language for domestic process', 'Typing speed 30+ WPM', 'De-escalation skills'],
@@ -1070,7 +1070,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Back Office / Data Processing Executive',
-    segment: 'BPS Non-Voice', segColor: '#3FC98A', segRgb: '63,201,138',
+    segment: 'BPS Non-Voice', segColor: 'var(--c-green)', segRgb: '63,201,138',
     salary: '₹1.8–3.5 LPA',
     must: ['Typing speed and accuracy (40+ WPM, 95%+ accuracy)', 'Attention to detail', 'Data validation basics', 'Basic MS Office — Excel and Word', 'Ability to follow SOPs precisely'],
     good: ['Domain knowledge (insurance, banking, healthcare)', 'Experience with document management systems', 'Basic SQL for data verification', 'Quality control mindset'],
@@ -1079,7 +1079,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Finance & Accounts (F&A) Analyst',
-    segment: 'F&A BPS', segColor: '#FFB347', segRgb: '255,179,71',
+    segment: 'F&A BPS', segColor: 'var(--c-amber)', segRgb: '255,179,71',
     salary: '₹2.5–7 LPA',
     must: ['Accounting fundamentals (debits, credits, double-entry)', 'Accounts Payable / Receivable processes', 'Bank reconciliation', 'MS Excel (intermediate — VLOOKUP, pivot tables)', 'Attention to detail and audit mindset'],
     good: ['SAP FI/CO or Oracle Financials', 'US GAAP or IFRS basics', 'RTR (Record to Report) process knowledge', 'Month-end close experience', 'CA Inter or equivalent qualification'],
@@ -1088,7 +1088,7 @@ const ROLES_DATA = [
   },
   {
     name: 'HR Operations / Shared Services Executive',
-    segment: 'HR BPS', segColor: '#FF8C42', segRgb: '255,140,66',
+    segment: 'HR BPS', segColor: 'var(--c-orange)', segRgb: '255,140,66',
     salary: '₹2.5–6 LPA',
     must: ['HR process basics (hire to retire)', 'Employee data management', 'Payroll processing fundamentals', 'MS Excel', 'Confidentiality and discretion'],
     good: ['SAP HCM or Workday HRMS', 'Labour law basics (Indian)', 'Recruitment coordination experience', 'HR helpdesk / ticketing tools', 'MBA-HR or PGDM-HR'],
@@ -1097,7 +1097,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Research / Data Analyst (KPO)',
-    segment: 'KPO Analytics', segColor: '#4A9EFF', segRgb: '74,158,255',
+    segment: 'KPO Analytics', segColor: 'var(--c-blue)', segRgb: '74,158,255',
     salary: '₹3.5–12 LPA',
     must: ['SQL — non-negotiable', 'Excel (advanced)', 'Research methodology and data validation', 'Clear written communication of findings', 'Statistical thinking'],
     good: ['Python (pandas, matplotlib)', 'Power BI or Tableau', 'Domain expertise (BFSI, pharma, retail)', 'Primary research methods', 'Bloomberg or Reuters (for financial research)'],
@@ -1106,7 +1106,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Legal Process Outsourcing (LPO) Analyst',
-    segment: 'KPO — LPO', segColor: '#E07BFF', segRgb: '224,123,255',
+    segment: 'KPO — LPO', segColor: 'var(--c-purple)', segRgb: '224,123,255',
     salary: '₹4–15 LPA',
     must: ['LLB or BA LLB (mandatory for most roles)', 'Contract review and drafting', 'Legal research skills', 'Attention to detail — zero tolerance for errors', 'Professional written English'],
     good: ['US or UK law familiarity', 'Intellectual property law', 'GDPR and data privacy', 'eDiscovery platforms', 'Contract lifecycle management tools'],
@@ -1115,7 +1115,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Medical Coder / Revenue Cycle Analyst',
-    segment: 'Healthcare BPS', segColor: '#4A9EFF', segRgb: '74,158,255',
+    segment: 'Healthcare BPS', segColor: 'var(--c-blue)', segRgb: '74,158,255',
     salary: '₹2.5–8 LPA (CPC-certified coders earn significantly more)',
     must: ['Medical terminology and anatomy basics', 'ICD-10-CM and CPT coding (for US process)', 'Health insurance and claims basics', 'Accuracy under volume and time pressure', 'Attention to clinical documentation'],
     good: ['CPC certification (AAPC) — significantly improves salary and employability', 'HCPCS coding', 'Denial management process', 'EHR / EMR platform experience', 'Clinical background (MBBS, B.Pharm, BSc Nursing)'],
@@ -1124,7 +1124,7 @@ const ROLES_DATA = [
   },
   {
     name: 'Content Moderator / Trust & Safety Analyst',
-    segment: 'Tech-enabled BPS', segColor: '#4A9EFF', segRgb: '74,158,255',
+    segment: 'Tech-enabled BPS', segColor: 'var(--c-blue)', segRgb: '74,158,255',
     salary: '₹2.5–6 LPA',
     must: ['Strong judgment and decision-making consistency', 'Ability to follow complex policy guidelines', 'Resilience — content can be disturbing', 'Clear written documentation of decisions', 'Attention to context and nuance'],
     good: ['Language skills (regional languages for Indian platforms)', 'Cultural context knowledge', 'Psychology or sociology background', 'Second language proficiency', 'QA and audit experience'],

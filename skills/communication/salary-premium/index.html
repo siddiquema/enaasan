@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <link href="../../../css/lang-styles.css" rel="stylesheet"/>
 <style>
-    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#4A6580;--radius:14px;--radius-lg:22px; }
+    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#8DA3B8;--radius:14px;--radius-lg:22px; }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{background:var(--night);color:var(--chalk);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -41,13 +41,13 @@
     .prose-body{color:var(--mist);font-size:0.98rem;line-height:1.8}
     .prose-body p{margin-bottom:16px}
     .prose-body strong{color:var(--chalk);font-weight:600}
-    .mechanism-box{margin:32px 0;padding:28px;background:rgba(25,47,68,0.6);border:1px solid var(--border);border-radius:var(--radius)}
+    .mechanism-box{margin:32px 0;padding:28px;background:color-mix(in srgb, var(--card) 60%, transparent);border:1px solid var(--border);border-radius:var(--radius)}
     .mechanism-title{font-family:'Syne',sans-serif;font-size:1.05rem;font-weight:700;color:var(--chalk);margin-bottom:12px}
     .mechanism-body{font-size:0.95rem;line-height:1.75;color:var(--mist)}
     .mechanism-body p{margin-bottom:10px}
     .divider{height:1px;background:var(--border);margin:52px 0}
     .nav-cards{display:flex;gap:12px;margin-top:48px;padding-top:48px;border-top:1px solid var(--border)}
-    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(25,47,68,0.6);transition:all 0.2s ease;cursor:pointer}
+    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:color-mix(in srgb, var(--card) 60%, transparent);transition:all 0.2s ease;cursor:pointer}
     .nav-card:hover{border-color:var(--gold);background:rgba(25,47,68,1)}
     .nav-card-label{font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
     .nav-card-title{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--chalk);display:flex;align-items:center;gap:8px}

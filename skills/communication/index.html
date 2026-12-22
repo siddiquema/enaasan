@@ -20,7 +20,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <link href="../../css/lang-styles.css" rel="stylesheet"/>
 <style>
-    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#4A6580;--radius:14px;--radius-lg:22px; }
+    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#8DA3B8;--radius:14px;--radius-lg:22px; }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{background:var(--night);color:var(--chalk);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -41,7 +41,7 @@
     .prose-body{color:var(--mist);font-size:0.98rem;line-height:1.8}
     .prose-body p{margin-bottom:16px}
     .cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-top:32px}
-    .card-link{display:block;padding:32px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(25,47,68,0.6);transition:all 0.25s ease;position:relative;overflow:hidden}
+    .card-link{display:block;padding:32px;border:1px solid var(--border);border-radius:var(--radius);background:color-mix(in srgb, var(--card) 60%, transparent);transition:all 0.25s ease;position:relative;overflow:hidden}
     .card-link::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(135deg,rgba(240,165,0,0.1),transparent);opacity:0;transition:opacity 0.25s ease}
     .card-link:hover{border-color:var(--gold);background:rgba(25,47,68,1);box-shadow:0 8px 32px rgba(240,165,0,0.15)}
     .card-link:hover::before{opacity:1}
@@ -128,9 +128,9 @@
       <a href="./salary-premium/" class="card-link">
         <div class="card-number">Guide 3</div>
         <div class="card-title">Why Employers Value Communication Skills</div>
-        <div class="card-description">The economic mechanism: reduced rework, faster resolution, fewer escalations, better retention. Understand the business value.</div>
+        <div class="card-description">The business reasons: less rework, faster resolution, fewer escalations and better customer retention, with published workplace research.</div>
         <div class="card-reading-time">7 min read</div>
-        <div class="card-arrow">→ Understand the ROI</div>
+        <div class="card-arrow">→ Read the guide</div>
       </a>
 
       <a href="./readiness/" class="card-link">

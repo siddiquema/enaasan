@@ -46,13 +46,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <style>
     :root {
-      --tech:     #4A9EFF;
-      --finance:  #3FC98A;
-      --business: #F0A500;
-      --creative: #E07BFF;
+      --tech:     var(--c-blue);
+      --finance:  var(--c-green);
+      --business: var(--gold);
+      --creative: var(--c-purple);
       --health:   #FF6B6B;
       --law:      #64B5F6;
-      --teaching: #FFB347;
+      --teaching: var(--c-amber);
       --ai:       #A78BFA;
       --radius:   14px;
       --radius-lg:22px;
@@ -299,7 +299,7 @@
     }
     .skill-col-heading.must { color: var(--gold); }
     .skill-col-heading.good { color: var(--mist); }
-    .skill-col-heading.tools { color: #4A9EFF; }
+    .skill-col-heading.tools { color: var(--c-blue); }
     .skill-list { display: flex; flex-direction: column; gap: 8px; }
     .skill-item {
       display: flex; align-items: flex-start; gap: 8px;
@@ -311,7 +311,7 @@
     }
     .must .skill-dot { background: var(--gold); }
     .good .skill-dot { background: var(--faint); }
-    .tools .skill-dot { background: #4A9EFF; }
+    .tools .skill-dot { background: var(--c-blue); }
 
     .build-strip {
       background: rgba(240,165,0,0.05);
@@ -566,8 +566,8 @@
     .share-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
     .share-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; padding: 9px 18px; border-radius: 100px; border: 1px solid var(--border); transition: transform 0.15s, border-color 0.18s; text-decoration: none; }
     .share-btn:hover { transform: translateY(-1px); }
-    .share-btn.whatsapp { color: #25D366; border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
-    .share-btn.linkedin { color: #0A66C2; border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
+    .share-btn.whatsapp { color: var(--c-green); border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
+    .share-btn.linkedin { color: var(--c-blue); border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
     .share-btn.twitter  { color: var(--chalk); border-color: var(--border); background: rgba(255,255,255,0.04); }
     .share-btn.email    { color: var(--gold); border-color: rgba(240,165,0,0.3); background: rgba(240,165,0,0.06); }
 
@@ -900,13 +900,13 @@
    DATA
 ══════════════════════════════════════════════ */
 const CATEGORIES = [
-  { id: 'tech',     label: 'Technology & IT',       icon: '💻', color: '#4A9EFF', rgb: '74,158,255' },
-  { id: 'finance',  label: 'Finance & Accounting',  icon: '📊', color: '#3FC98A', rgb: '63,201,138' },
-  { id: 'business', label: 'Business & Operations', icon: '🏢', color: '#F0A500', rgb: '240,165,0' },
-  { id: 'creative', label: 'Creative & Design',     icon: '🎨', color: '#E07BFF', rgb: '224,123,255' },
+  { id: 'tech',     label: 'Technology & IT',       icon: '💻', color: 'var(--c-blue)', rgb: '74,158,255' },
+  { id: 'finance',  label: 'Finance & Accounting',  icon: '📊', color: 'var(--c-green)', rgb: '63,201,138' },
+  { id: 'business', label: 'Business & Operations', icon: '🏢', color: 'var(--gold)', rgb: '240,165,0' },
+  { id: 'creative', label: 'Creative & Design',     icon: '🎨', color: 'var(--c-purple)', rgb: '224,123,255' },
   { id: 'health',   label: 'Healthcare',            icon: '🏥', color: '#FF6B6B', rgb: '255,107,107' },
   { id: 'law',      label: 'Law & Policy',          icon: '⚖️', color: '#64B5F6', rgb: '100,181,246' },
-  { id: 'teaching', label: 'Education & Teaching',  icon: '📚', color: '#FFB347', rgb: '255,179,71'  },
+  { id: 'teaching', label: 'Education & Teaching',  icon: '📚', color: 'var(--c-amber)', rgb: '255,179,71'  },
   { id: 'ai',       label: 'AI & Machine Learning', icon: '🤖', color: '#A78BFA', rgb: '167,139,250', hot: true },
   { id: 'emerging', label: 'New & Emerging Roles',  icon: '🌱', color: '#7CD992', rgb: '124,217,146',
     intro: 'Roles employers named for freshers in July–December 2026, from TeamLease EdTech\'s Career Outlook Report HY2 2026 (survey of 1,097 employers) and Naukri JobSpeak October 2026. Each role links to its sources. Last reviewed: November 2026.' },

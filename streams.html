@@ -49,10 +49,10 @@
 <style>
     /* ── Tokens (same as homepage) ─────────────────── */
     :root {
-      --science:   #4A9EFF;
-      --commerce:  #3FC98A;
-      --arts:      #E07BFF;
-      --voc:       #FF8C42;
+      --science:   var(--c-blue);
+      --commerce:  var(--c-green);
+      --arts:      var(--c-purple);
+      --voc:       var(--c-orange);
       --radius:    14px;
       --radius-lg: 22px;
     }
@@ -184,7 +184,7 @@
     }
     .interest-tile:hover {
       transform: translateY(-3px);
-      box-shadow: 0 12px 36px rgba(0,0,0,0.3);
+      box-shadow: 0 12px 36px color-mix(in srgb, var(--night) 60%, transparent);
     }
     .interest-tile:active {
       transform: scale(0.97);
@@ -253,7 +253,7 @@
     }
     .stream-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 32px rgba(0,0,0,0.3);
+      box-shadow: 0 10px 32px color-mix(in srgb, var(--night) 60%, transparent);
     }
     .stream-card:active {
       transform: scale(0.985);
@@ -560,8 +560,8 @@
     .share-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
     .share-btn { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; padding: 9px 18px; border-radius: 100px; border: 1px solid var(--border); transition: transform 0.15s, border-color 0.18s; text-decoration: none; }
     .share-btn:hover { transform: translateY(-1px); }
-    .share-btn.whatsapp { color: #25D366; border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
-    .share-btn.linkedin { color: #0A66C2; border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
+    .share-btn.whatsapp { color: var(--c-green); border-color: rgba(37,211,102,0.3); background: rgba(37,211,102,0.06); }
+    .share-btn.linkedin { color: var(--c-blue); border-color: rgba(10,102,194,0.3); background: rgba(10,102,194,0.06); }
     .share-btn.twitter  { color: var(--chalk); border-color: var(--border); background: rgba(255,255,255,0.04); }
     .share-btn.email    { color: var(--gold); border-color: rgba(240,165,0,0.3); background: rgba(240,165,0,0.06); }
 
@@ -757,7 +757,7 @@ const STREAMS = {
   pcm: {
     name: 'Science — PCM',
     icon: '⚛️',
-    color: '#4A9EFF',
+    color: 'var(--c-blue)',
     rgb: '74,158,255',
     tagline: 'Physics, Chemistry, Mathematics',
     badge: 'Science Stream',
@@ -769,31 +769,31 @@ const STREAMS = {
     nodes: [
       {
         stage: 'Right now · Grade 10 done',
-        icon: '🏫', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🏫', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'You choose PCM in Class 11',
         desc: 'Physics, Chemistry, and Maths become your core subjects for the next two years. It is demanding, but it sets you up for the widest range of careers in science and technology.',
         options: ['Physics + Chemistry + Maths', 'Optional: Computer Science', 'Optional: Biology (BiPC → both Science paths open)'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: [],
         careers: []
       },
       {
         stage: 'During Class 11 & 12',
-        icon: '📝', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '📝', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Entrance exams you can prepare for',
         desc: 'Most competitive engineering and science seats are entrance-based. Starting preparation in Class 11 makes a real difference.',
         options: [],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: ['JEE Main', 'JEE Advanced (IITs)', 'TS EAMCET / AP EAMCET', 'BITSAT (BITS Pilani)', 'VITEEE', 'MHT-CET'],
         careers: []
       },
       {
         stage: 'After Class 12',
-        icon: '🎓', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🎓', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Degrees you can pursue',
         desc: 'Click any option to see what careers it leads to.',
         options: ['B.Tech / B.E. (Engineering)', 'B.Sc. (Pure Science)', 'B.Arch (Architecture)', 'B.Sc. Nursing / Allied Health', 'Defence (NDA)'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: [],
         careers: {
           'B.Tech / B.E. (Engineering)': ['Software Engineer','Data Scientist','Mechanical Engineer','Civil Engineer','Electronics Engineer','Robotics Engineer'],
@@ -805,11 +805,11 @@ const STREAMS = {
       },
       {
         stage: 'After your degree',
-        icon: '🚀', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🚀', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Where you can go from here',
         desc: 'A PCM degree opens doors well beyond engineering.',
         options: ['M.Tech / MS (Specialisation)', 'MBA (Management)', 'UPSC / Civil Services', 'Research (PhD)', 'Start your own company'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: ['GATE (M.Tech)', 'CAT / GMAT (MBA)', 'GRE (MS abroad)', 'UPSC CSE'],
         careers: []
       }
@@ -819,7 +819,7 @@ const STREAMS = {
   pcb: {
     name: 'Science — PCB',
     icon: '🧬',
-    color: '#4A9EFF',
+    color: 'var(--c-blue)',
     rgb: '74,158,255',
     tagline: 'Physics, Chemistry, Biology',
     badge: 'Science Stream',
@@ -831,31 +831,31 @@ const STREAMS = {
     nodes: [
       {
         stage: 'Right now · Grade 10 done',
-        icon: '🏫', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🏫', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'You choose PCB in Class 11',
         desc: 'Physics, Chemistry, and Biology form your core. If you add Maths as a 6th subject (PCMB), you keep both engineering and medical options open.',
         options: ['Physics + Chemistry + Biology', 'Tip: Add Maths as 6th subject → keeps JEE option alive'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: [],
         careers: []
       },
       {
         stage: 'During Class 11 & 12',
-        icon: '📝', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '📝', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Entrance exams to prepare for',
         desc: 'NEET is the single gateway to medical seats in India — government and private. Start early.',
         options: [],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: ['NEET-UG (MBBS, BDS, BAMS)', 'TS EAMCET (Pharma / Agri)', 'AP EAMCET', 'JIPMER', 'AIIMS (now via NEET)'],
         careers: []
       },
       {
         stage: 'After Class 12',
-        icon: '🎓', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🎓', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Degrees you can pursue',
         desc: 'Click any option to see what careers it leads to.',
         options: ['MBBS (Medicine)', 'BDS (Dentistry)', 'B.Pharm (Pharmacy)', 'B.Sc. Nursing', 'BAMS / BHMS (Ayurveda / Homeopathy)', 'B.Sc. Biotechnology / Life Sciences'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: [],
         careers: {
           'MBBS (Medicine)': ['Doctor (GP)','Surgeon','Specialist (Cardiologist, Neurologist…)','Medical Researcher'],
@@ -868,11 +868,11 @@ const STREAMS = {
       },
       {
         stage: 'After your degree',
-        icon: '🚀', color: '#4A9EFF', rgb: '74,158,255',
+        icon: '🚀', color: 'var(--c-blue)', rgb: '74,158,255',
         title: 'Where you can go from here',
         desc: 'Medicine and life sciences have long but rewarding paths.',
         options: ['MD / MS (Specialisation)', 'MPH (Public Health)', 'PhD (Research)', 'Hospital Management (MBA)', 'Work abroad (USMLE / PLAB)'],
-        optionColor: '#4A9EFF',
+        optionColor: 'var(--c-blue)',
         exams: ['NEET-PG', 'USMLE (USA)', 'PLAB (UK)', 'CAT (MBA in Hospital Mgmt)'],
         careers: []
       }
@@ -882,7 +882,7 @@ const STREAMS = {
   commerce: {
     name: 'Commerce',
     icon: '📈',
-    color: '#3FC98A',
+    color: 'var(--c-green)',
     rgb: '63,201,138',
     tagline: 'Accounts, Business Studies, Economics',
     badge: 'Commerce Stream',
@@ -894,31 +894,31 @@ const STREAMS = {
     nodes: [
       {
         stage: 'Right now · Grade 10 done',
-        icon: '🏫', color: '#3FC98A', rgb: '63,201,138',
+        icon: '🏫', color: 'var(--c-green)', rgb: '63,201,138',
         title: 'You choose Commerce in Class 11',
         desc: 'Accountancy, Business Studies, and Economics are your core. Adding Maths opens doors to B.Com (Hons), BBA, and finance-heavy roles.',
         options: ['Accounts + Business Studies + Economics', 'With Maths → broader quantitative options', 'Without Maths → still very wide scope'],
-        optionColor: '#3FC98A',
+        optionColor: 'var(--c-green)',
         exams: [],
         careers: []
       },
       {
         stage: 'During Class 11 & 12',
-        icon: '📝', color: '#3FC98A', rgb: '63,201,138',
+        icon: '📝', color: 'var(--c-green)', rgb: '63,201,138',
         title: 'Entrance exams and early tracks',
         desc: 'Some professional tracks like CA start right after Class 12 — you can even register for CA Foundation while in Class 12.',
         options: [],
-        optionColor: '#3FC98A',
+        optionColor: 'var(--c-green)',
         exams: ['CA Foundation (ICAI)', 'CS Foundation (ICSI)', 'CUET (Central Universities)', 'IPM Aptitude Test (IIM BBA)', 'CLAT (if considering Law)'],
         careers: []
       },
       {
         stage: 'After Class 12',
-        icon: '🎓', color: '#3FC98A', rgb: '63,201,138',
+        icon: '🎓', color: 'var(--c-green)', rgb: '63,201,138',
         title: 'Degrees and professional courses',
         desc: 'Click any option to see what careers it leads to.',
         options: ['B.Com / B.Com (Hons)', 'BBA / BMS', 'CA (Chartered Accountancy)', 'CS (Company Secretary)', 'Economics (Hons)', 'LLB (Law)'],
-        optionColor: '#3FC98A',
+        optionColor: 'var(--c-green)',
         exams: [],
         careers: {
           'B.Com / B.Com (Hons)': ['Accountant','Financial Analyst','Banking Professional','Tax Consultant','Business Development'],
@@ -931,11 +931,11 @@ const STREAMS = {
       },
       {
         stage: 'After your degree',
-        icon: '🚀', color: '#3FC98A', rgb: '63,201,138',
+        icon: '🚀', color: 'var(--c-green)', rgb: '63,201,138',
         title: 'Where you can go from here',
         desc: 'Commerce graduates have some of the most flexible higher education pathways.',
         options: ['MBA (IIM and other top schools)', 'CFA (Chartered Financial Analyst)', 'LLM (Law specialisation)', 'M.Com / MA Economics', 'UPSC / Civil Services', 'Start your own business'],
-        optionColor: '#3FC98A',
+        optionColor: 'var(--c-green)',
         exams: ['CAT / XAT / SNAP (MBA)', 'CFA Level 1–3', 'GMAT (MBA abroad)', 'UPSC CSE'],
         careers: []
       }
@@ -945,7 +945,7 @@ const STREAMS = {
   arts: {
     name: 'Arts & Humanities',
     icon: '🎭',
-    color: '#E07BFF',
+    color: 'var(--c-purple)',
     rgb: '224,123,255',
     tagline: 'History, Geography, Political Science, Languages, Psychology…',
     badge: 'Arts & Humanities Stream',
@@ -957,31 +957,31 @@ const STREAMS = {
     nodes: [
       {
         stage: 'Right now · Grade 10 done',
-        icon: '🏫', color: '#E07BFF', rgb: '224,123,255',
+        icon: '🏫', color: 'var(--c-purple)', rgb: '224,123,255',
         title: 'You choose Arts & Humanities in Class 11',
         desc: 'You pick subjects like History, Political Science, Geography, Psychology, Sociology, or Fine Arts. This is not a "backup" stream — it is the deliberate choice of students who think broadly.',
         options: ['History + Political Science + Geography (Social track)', 'Psychology + Sociology + English (People track)', 'Fine Arts / Music (Creative track)', 'Mix based on your school\'s offerings'],
-        optionColor: '#E07BFF',
+        optionColor: 'var(--c-purple)',
         exams: [],
         careers: []
       },
       {
         stage: 'During Class 11 & 12',
-        icon: '📝', color: '#E07BFF', rgb: '224,123,255',
+        icon: '📝', color: 'var(--c-purple)', rgb: '224,123,255',
         title: 'Entrance exams and tracks to explore',
         desc: 'Arts students have a surprisingly wide exam landscape — from law to design to civil services.',
         options: [],
-        optionColor: '#E07BFF',
+        optionColor: 'var(--c-purple)',
         exams: ['CLAT (Law — NLUs)', 'CUET (Central Universities)', 'NID / NIFT / UCEED (Design)', 'Mass Comm entrance exams', 'NDA (if considering Defence)'],
         careers: []
       },
       {
         stage: 'After Class 12',
-        icon: '🎓', color: '#E07BFF', rgb: '224,123,255',
+        icon: '🎓', color: 'var(--c-purple)', rgb: '224,123,255',
         title: 'Degrees and creative tracks',
         desc: 'Click any option to see what careers it leads to.',
         options: ['BA (History / Political Sci / Sociology)', 'BA Psychology', 'BFA / B.Des (Design)', 'LLB (Law)', 'BA Journalism / Mass Comm', 'BA Economics'],
-        optionColor: '#E07BFF',
+        optionColor: 'var(--c-purple)',
         exams: [],
         careers: {
           'BA (History / Political Sci / Sociology)': ['Civil Servant (IAS/IPS)','Journalist','Policy Researcher','Social Worker','Lecturer / Professor','NGO Professional'],
@@ -994,11 +994,11 @@ const STREAMS = {
       },
       {
         stage: 'After your degree',
-        icon: '🚀', color: '#E07BFF', rgb: '224,123,255',
+        icon: '🚀', color: 'var(--c-purple)', rgb: '224,123,255',
         title: 'Where you can go from here',
         desc: 'Arts graduates dominate India\'s civil services and lead in media, design, law, and social sectors.',
         options: ['UPSC Civil Services (IAS, IFS, IPS)', 'MA / M.Des / LLM (Specialisation)', 'MBA (Management)', 'State PSC exams', 'PhD (Academia)', 'Journalism / Content entrepreneurship'],
-        optionColor: '#E07BFF',
+        optionColor: 'var(--c-purple)',
         exams: ['UPSC CSE', 'State PSC exams', 'CLAT PG (LLM)', 'CAT / XAT (MBA)', 'MA entrance exams (JNU, DU, HCU)'],
         careers: []
       }
@@ -1008,7 +1008,7 @@ const STREAMS = {
   vocational: {
     name: 'Vocational / Skill-based',
     icon: '🛠️',
-    color: '#FF8C42',
+    color: 'var(--c-orange)',
     rgb: '255,140,66',
     tagline: 'ITI, Polytechnic, NSQF-aligned courses',
     badge: 'Vocational Track',
@@ -1020,31 +1020,31 @@ const STREAMS = {
     nodes: [
       {
         stage: 'Right now · Grade 10 done',
-        icon: '🏫', color: '#FF8C42', rgb: '255,140,66',
+        icon: '🏫', color: 'var(--c-orange)', rgb: '255,140,66',
         title: 'You choose a Vocational track after Class 10',
         desc: 'Options include ITI (Industrial Training Institute), Polytechnic Diploma, or NSQF-level courses in your area of interest.',
         options: ['ITI (1–2 year skill certificates)', 'Polytechnic Diploma (3 years)', 'Class 11–12 with Vocational subject (CBSE / State Board)', 'Short-term NSQF / PMKVY courses'],
-        optionColor: '#FF8C42',
+        optionColor: 'var(--c-orange)',
         exams: [],
         careers: []
       },
       {
         stage: 'During training',
-        icon: '📝', color: '#FF8C42', rgb: '255,140,66',
+        icon: '📝', color: 'var(--c-orange)', rgb: '255,140,66',
         title: 'Key tracks and trade options',
         desc: 'ITI and Polytechnic cover dozens of trades. Pick the one closest to your interest.',
         options: [],
-        optionColor: '#FF8C42',
+        optionColor: 'var(--c-orange)',
         exams: ['ITI entrance (state-wise)', 'Polytechnic entrance (POLYCET in TS/AP)', 'NSQF Level 3–5 certifications'],
         careers: []
       },
       {
         stage: 'After training (1–3 years)',
-        icon: '🎓', color: '#FF8C42', rgb: '255,140,66',
+        icon: '🎓', color: 'var(--c-orange)', rgb: '255,140,66',
         title: 'What you can do with these skills',
         desc: 'Click any option to see what jobs it leads to.',
         options: ['IT / Computer Hardware', 'Electrician / Electronics', 'Hospitality & Tourism', 'Beauty & Wellness', 'Automobile / Mechanics', 'Healthcare Support'],
-        optionColor: '#FF8C42',
+        optionColor: 'var(--c-orange)',
         exams: [],
         careers: {
           'IT / Computer Hardware': ['Computer Technician','Network Support','Help Desk Analyst','Hardware Repair Specialist'],
@@ -1057,11 +1057,11 @@ const STREAMS = {
       },
       {
         stage: 'Later, if you want to go further',
-        icon: '🚀', color: '#FF8C42', rgb: '255,140,66',
+        icon: '🚀', color: 'var(--c-orange)', rgb: '255,140,66',
         title: 'Vocational is not a dead end',
         desc: 'Lateral entry options exist for Polytechnic holders to join B.Tech in 2nd year. Many vocational graduates also start their own businesses.',
         options: ['B.Tech via Lateral Entry (Polytechnic holders)', 'B.Voc degree (university-level)', 'Entrepreneur / Start your own workshop or business', 'Advance certification in your trade'],
-        optionColor: '#FF8C42',
+        optionColor: 'var(--c-orange)',
         exams: ['ECET (Lateral Entry into B.Tech — TS/AP)', 'B.Voc entrance (state universities)'],
         careers: []
       }

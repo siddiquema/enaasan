@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 <link href="../../../css/lang-styles.css" rel="stylesheet"/>
 <style>
-    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#4A6580;--radius:14px;--radius-lg:22px; }
+    :root { --night:#0D1B2A;--ink:#14273A;--card:#192F44;--border:#1E3A52;--gold:#F0A500;--glow:#FFD166;--chalk:#F2EFE9;--mist:#A8C0D4;--faint:#8DA3B8;--radius:14px;--radius-lg:22px; }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth}
     body{background:var(--night);color:var(--chalk);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -41,11 +41,11 @@
     .prose-body{color:var(--mist);font-size:0.98rem;line-height:1.8}
     .prose-body p{margin-bottom:16px}
     .prose-body strong{color:var(--chalk);font-weight:600}
-    .example-box{margin:32px 0;padding:28px;background:rgba(25,47,68,0.6);border:1px solid var(--border);border-radius:var(--radius)}
+    .example-box{margin:32px 0;padding:28px;background:color-mix(in srgb, var(--card) 60%, transparent);border:1px solid var(--border);border-radius:var(--radius)}
     .example-title{font-family:'Syne',sans-serif;font-size:1.1rem;font-weight:700;color:var(--chalk);margin-bottom:16px}
     .example-intro{font-size:0.95rem;color:var(--mist);margin-bottom:16px;font-style:italic}
     .comparison-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
-    .comparison-column{padding:16px;background:rgba(0,0,0,0.3);border-radius:var(--radius);border-left:3px solid var(--border)}
+    .comparison-column{padding:16px;background:color-mix(in srgb, var(--night) 60%, transparent);border-radius:var(--radius);border-left:3px solid var(--border)}
     .comparison-column.strong{border-left-color:var(--gold)}
     .comparison-header{font-family:'Syne',sans-serif;font-size:0.95rem;font-weight:700;color:var(--chalk);margin-bottom:12px}
     .comparison-items{font-size:0.9rem;line-height:1.7;color:var(--mist)}
@@ -53,7 +53,7 @@
     .key-insight{font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:600;color:var(--gold);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
     .divider{height:1px;background:var(--border);margin:52px 0}
     .nav-cards{display:flex;gap:12px;margin-top:48px;padding-top:48px;border-top:1px solid var(--border)}
-    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(25,47,68,0.6);transition:all 0.2s ease;cursor:pointer}
+    .nav-card{flex:1;padding:20px;border:1px solid var(--border);border-radius:var(--radius);background:color-mix(in srgb, var(--card) 60%, transparent);transition:all 0.2s ease;cursor:pointer}
     .nav-card:hover{border-color:var(--gold);background:rgba(25,47,68,1)}
     .nav-card.disabled{opacity:0.5;cursor:not-allowed}
     .nav-card-label{font-family:'DM Mono',monospace;font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
