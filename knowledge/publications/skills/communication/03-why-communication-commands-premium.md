@@ -31,6 +31,8 @@ relationships:
 tags: [communication, soft-skills, salary]
 ---
 
+> **Status (22 Dec 2026): figures withdrawn.** The salary premium, rupee amounts, percentages and career totals in this note had no named public source and are no longer on the published page. The "recruiter interviews" did not take place. Do not reuse these figures. See the live page for the current text.
+
 # Why Communication Skills Command a 20–30% Salary Premium
 
 ---
