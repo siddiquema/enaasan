@@ -22,7 +22,7 @@ md = open(os.path.join(KIT, 'brand-kit.md')).read()
 body = markdown.markdown(md.split('\n---\n', 1)[1], extensions=['tables', 'fenced_code'])
 intro = markdown.markdown(md.split('\n---\n', 1)[0].split('\n', 2)[2], extensions=['tables'])
 
-roles = ['night', 'ink', 'card', 'border', 'gold', 'glow', 'chalk', 'mist', 'faint']
+roles = ['night', 'ink', 'card', 'border', 'gold', 'glow', 'chalk', 'mist', 'faint', 'on-gold']
 def swatches(name):
     t = tok['themes'][name]
     cells = ''.join(f'<div class="sw"><div class="chip" style="background:{t[r]}"></div>'
@@ -61,14 +61,14 @@ a {{ color:#855700; }}
 .lw {{ width:90mm; }} .lw svg, .ic svg, .wm svg {{ width:100%; height:auto; display:block; }}
 .cap {{ font-size:8.5pt; color:#5A5047; margin:3px 0 10px; }}
 .icons {{ display:flex; gap:10mm; align-items:flex-end; margin:6px 0 4px; }}
-.swgrid {{ display:grid; grid-template-columns:repeat(9,1fr); gap:3mm; }}
+.swgrid {{ display:grid; grid-template-columns:repeat(10,1fr); gap:3mm; }}
 .sw {{ font-size:7pt; }} .sw b {{ display:block; font-family:'DM Mono',monospace; font-weight:400; }} .sw span {{ font-family:'DM Mono',monospace; color:#5A5047; }}
 .chip {{ height:14mm; border-radius:6px; border:1px solid #D4CCBF; margin-bottom:2px; }}
 .type p {{ margin:2px 0; }}
 .visual {{ break-after:page; }}
 </style></head><body>
 <section class="cover"><div><div class="band"></div><div class="wm">{svg('enaasan-wordmark-on-light.svg')}</div>
-<h1>Brand Kit</h1><p class="eyebrow">Version 1.0 · December 2026 · enaasan.online</p>
+<h1>Brand Kit</h1><p class="eyebrow">Version {tok["version"]} · December 2026 · enaasan.online</p>
 <p style="max-width:140mm">Logo, colour, type and components for enaasan.online and every product under the enaasan name.</p></div>
 <p class="eyebrow">Free career guidance for Indian students · Owner: Siddique Ahamed</p></section>
 <section class="visual"><h2 style="border:0;margin-top:0">Logo</h2>{logos}

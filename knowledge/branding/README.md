@@ -12,7 +12,7 @@ Defines how enaasan sounds and looks, so that a Career Profile written this year
 | `writing-style.md` | Reading level, sentence construction, spelling conventions, accessibility |
 | `tone-of-voice.md` | Voice and tone specifically — how to sound honest without sounding cold, plain without sounding condescending |
 | `visual-language.md` | Colour, typography, illustration and photography style, document design principles |
-| `kit/` | **Brand kit v1.0**: `brand-kit.md` (+ PDF), `tokens.css` / `tokens.json` for all three themes, measured contrast, components, rules for new products such as WorkSim. Logo files are in `knowledge/assets/logos/`. Start here when building anything new. |
+| `kit/` | **Brand kit v1.1**: `brand-kit.md` (+ PDF), `tokens.css` / `tokens.json` for all three themes, measured contrast, components, rules for new products such as WorkSim. Logo files are in `knowledge/assets/logos/`. Start here when building anything new. |
 
 ## Naming Convention
 
