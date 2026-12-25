@@ -10,11 +10,12 @@ Matches the live site's existing system exactly — this is not a new palette, i
 | Ink | `#14273A` | Secondary dark surface (footers, panel backgrounds) |
 | Card | `#192F44` | Card/section backgrounds on dark surfaces |
 | Border | `#1E3A52` | Hairlines and dividers on dark surfaces |
-| Gold | `#F0A500` | Primary accent — CTAs, links, emphasis |
+| Gold | `#F0A500` | Primary accent — CTAs, links, emphasis (light theme uses `#6A4500`) |
 | Glow | `#FFD166` | Hover/active state for gold elements |
 | Chalk | `#F2EFE9` | Primary text on dark surfaces |
 | Mist | `#A8C0D4` | Secondary/muted text on dark surfaces |
-| Faint | `#4A6580` | Tertiary text, captions, footer copy |
+| Faint | `#8DA3B8` | Tertiary text, captions, footer copy |
+| On gold | `#0D1B2A` | Text on gold buttons (white in the light theme) |
 
 ## Typography
 
