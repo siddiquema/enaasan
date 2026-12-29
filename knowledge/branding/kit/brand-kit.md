@@ -1,6 +1,6 @@
 # enaasan Brand Kit
 
-**Version:** 1.1 · **Updated:** 2026-12-25 · **Owner:** Siddique Ahamed
+**Version:** 1.2 · **Updated:** 2026-12-29 · **Owner:** Siddique Ahamed
 
 This is the one document to hand to anyone building something under the enaasan name: a new page, a report, a
 LinkedIn post, a printed workbook, or a separate product such as WorkSim (`app.enaasan.online`).
@@ -116,11 +116,12 @@ translated and read by screen readers.
   version instead.
 - Put the gold-on-dark wordmark on a light background (the chalk "en" disappears).
 
-### 4.5 Known inconsistency
+### 4.5 Favicon and app icons
 
-`favicon.svg` on the live site draws the "e" as live text in Arial Black, so it renders in whichever bold font the
-device has. **Recommendation (not yet applied to the site):** replace it with `enaasan-icon.svg` and add the PNG
-sizes as `<link rel="icon">` and `apple-touch-icon` tags.
+Since 29 Dec 2026 every page uses the brand icon: `favicon.svg` (copy of `enaasan-icon.svg`), `favicon-48.png`
+(search results), `favicon.ico` (16, 32, 48 px, for tools that ask for it by default) and `apple-touch-icon.png`
+(180 px, square, for iPhone home screens; iOS rounds the corners itself). All are in the site root. New pages
+copy the three `<link rel="icon">` / `apple-touch-icon` tags from any existing page.
 
 ---
 
@@ -371,3 +372,4 @@ Applies to WorkSim and anything after it.
 |---|---|---|
 | 1.0 | 2026-12-19 | First kit: logo files, tokens for all three themes, measured contrast, components, new-product rules |
 | 1.1 | 2026-12-25 | Palette A applied to the site: new gold, glow, mist and faint values so all text passes in every theme; `--on-gold` and data colour tokens (`--c-*`); cream top bar in light; language pills on `--gold`; rule against claiming research that was not done; contrast audit script |
+| 1.2 | 2026-12-29 | Favicon replaced with the brand icon on every page, plus PNG, ICO and Apple touch icon (§4.5) |
