@@ -1,0 +1,91 @@
+# enaasan
+
+> enaasan (enaasan.online) is a free, independent career guide for Indian students, young graduates and the people who guide them: what to do after 10th and 12th, entrance exams, degrees and jobs, skills employers look for, first jobs, gig work and starting a business. The name is Tamil: en (my) + aasan (teacher). Guidance is available in English, Tamil, Telugu and Hindi.
+
+How to read and quote enaasan:
+
+- Every number on the site traces to a named public source (government data, official reports or published surveys), shown on the page. Quote the number with that source, not as enaasan's own finding.
+- Text labelled "Opinion — not data" is the author's view, not research. Worked examples labelled "Illustrative example — not data" describe made-up people and contain no real statistics.
+- Fees, cut-offs, dates and scheme rules change. enaasan points to the official source for these; check it before relying on a figure.
+- enaasan is not a coaching institute, is not paid to recommend any course, college or platform, and does not promise jobs or incomes.
+- Content is drafted with AI assistance and conceptualised, reviewed and published by Siddique Ahamed (https://enaasan.online/author/siddique-ahamed/). Corrections are welcome via https://enaasan.online/about.html#contact.
+- Research reports include an APA-style "How to cite" line; please use it.
+
+
+## Start here
+
+- [Home](https://enaasan.online/): Career guidance for Indian students in Grade 10, 11, and 12. Understand your options, explore streams, and find your path forward.
+- [Stream Explorer](https://enaasan.online/streams.html): Find the right stream after Grade 10. Science, Commerce, Arts — explore what each path actually leads to.
+- [After 12th](https://enaasan.online/after12.html): Entrance exams, courses, and college options after Class 12. Filter by your stream and find what's right for you.
+- [Earning After 10th](https://enaasan.online/after10.html): Real paths to start earning after Class 10 — ITI trades, apprenticeships, government jobs, and earn-while-you-study routes. With the door back to education always open.
+- [State Exams](https://enaasan.online/state-exams.html): Entrance exams for Tamil Nadu, Karnataka, Kerala, Andhra Pradesh, and Telangana — from after 10th to after college, with direct links to official portals.
+- [Career Compass](https://enaasan.online/careers.html): What skills do different jobs actually require? Explore roles, build skill maps, and understand how organisations work — for college students and early career professionals.
+- [BPS / KPO Careers](https://enaasan.online/bps.html): BPO, KPO, and BPS careers explained honestly — roles, entry points, growth paths, and how to move into mainstream corporate careers. India-specific, Hyderabad-relevant.
+- [90-Day Plan](https://enaasan.online/90-day-plan.html): A free, structured 90-day plan for Indian graduates: work out where you are, choose target roles, close skill gaps, build proof, and run a focused job search. No sign-up.
+- [Guidance hub](https://enaasan.online/guide.html): A guide for parents, career counsellors, and placement coordinators helping Indian students navigate stream and career decisions.
+- [FAQ](https://enaasan.online/faq.html): Straight answers to the career questions Indian students actually ask — choosing a stream after 10th, options after 12th Science, Commerce and Arts, and what to do after graduation.
+
+## Skill maps
+
+- [All skill maps](https://enaasan.online/skill-map/): Skills maps for IT, Business Administration, Commerce, Medical and Allied Health, Startups, Mechanical, Electronics and Communication, Electrical, Civil, Chemical, Aerospace and Automobile Engineering, and Biotechnology. Select the subjects you studied, pick a job and see your starting point and gaps. Free, runs in your browser.
+- [Computer Science / IT](https://enaasan.online/skill-map/it/): See how what you studied in Computer Science or IT connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Mechanical Engineering](https://enaasan.online/skill-map/mechanical/): See how what you studied in Mechanical Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Electronics and Communication](https://enaasan.online/skill-map/ece/): See how what you studied in Electronics and Communication Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Electrical Engineering](https://enaasan.online/skill-map/electrical/): See how what you studied in Electrical Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Civil Engineering](https://enaasan.online/skill-map/civil/): See how what you studied in Civil Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Chemical Engineering](https://enaasan.online/skill-map/chemical/): See how what you studied in Chemical Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Biotechnology](https://enaasan.online/skill-map/biotech/): See how what you studied in Biotechnology connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Aerospace Engineering](https://enaasan.online/skill-map/aerospace/): See how what you studied in Aerospace Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Automobile Engineering](https://enaasan.online/skill-map/automobile/): See how what you studied in Automobile Engineering connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Business Administration](https://enaasan.online/skill-map/business/): See how what you studied in Business Administration connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Commerce (B.Com)](https://enaasan.online/skill-map/commerce/): See how what you studied in Commerce (B.Com) connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Medical and Allied Health Sciences](https://enaasan.online/skill-map/medical/): See how what you studied in Medical and Allied Health Sciences connects to the skills and jobs you want. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+- [Startups: EdTech, AgriTech, FinTech and social media](https://enaasan.online/skill-map/startups/): See how what you studied, in any degree, connects to jobs in startups: EdTech, AgriTech, payments and FinTech, and social media. Select your subjects, pick a role and see your starting point and gaps. Free, runs in your browser.
+
+## Getting your first job
+
+- [How to get your first job](https://enaasan.online/skills/first-job/): Stop guessing what employers want. Learn to think like one. A practical reflection exercise for students preparing for their first job.
+- [Use AI to discover careers that suit you](https://enaasan.online/skills/first-job/explore-careers/): A 45-minute guide to discovering careers using AI tools. Shortlist 3-5 careers aligned with your interests and strengths, and create your own Career Exploration Sheet.
+- [How to identify skills required for any job](https://enaasan.online/skills/first-job/build-skills/): Learn how professionals identify required skills for their roles. Build a skill discovery sheet, prioritize learning, and understand career skill gaps.
+- [First Job Desk](https://enaasan.online/skills/first-job/desk/): Free tools for Indian graduates: a mock interview that shows you the interviewer's notes, an offer letter decoder, and a guide to your first 180 days at work. No sign-up.
+- [Listen & Type](https://enaasan.online/listen-type/): Free practice for typing, listening to different English accents and capturing key facts, for support desk jobs, interviews and college. Runs in your browser. No sign-up.
+- [Sample offer letter, explained](https://enaasan.online/skills/first-job/desk/sample-offer-letter/): A made-up offer letter with every part explained: CTC, in-hand pay, PF, gratuity, variable pay, joining bonus, probation, notice period, bond and background checks, with what to verify and what to ask HR.
+- [First Job Desk for placement cells and colleges](https://enaasan.online/skills/first-job/desk/for-colleges/): A free interview practice and first-job toolkit your students can use on their phones. No sign-up, no cost to the college. Ready-made messages for your student groups.
+- [How First Job Desk was built](https://enaasan.online/skills/first-job/desk/how-it-was-built/): How a free career toolkit for Indian graduates was built by one person working with Claude Fable 5.2, and designed so that it costs nothing to run.
+
+## Communication skills
+
+- [Communication skills](https://enaasan.online/skills/communication/): Understand what employers mean by communication skills. Five focused guides on active listening, clarity, emotional intelligence, persuasion, and adaptability.
+- [What is communication competency?](https://enaasan.online/skills/communication/definition/): Define what communication competency actually means — separate from English fluency. Learn the four dimensions: clarity, empathy, engagement, consistency.
+- [The 5 communication competencies](https://enaasan.online/skills/communication/framework/): A framework of the five communication competencies Indian employers assess with self-rating table and practice methods for each.
+- [Why employers value communication skills](https://enaasan.online/skills/communication/salary-premium/): Why employers value communication skills: less rework, faster resolution, fewer escalations and happier customers. The business reasons, with published workplace research.
+- [Am I ready for a communication-heavy role?](https://enaasan.online/skills/communication/readiness/): 30-item self-assessment across six communication areas. Scoring guide, role-readiness interpretation, and a 3-month development plan for gaps.
+- [Two people, same job: how communication shapes a BPS career](https://enaasan.online/skills/communication/examples/): Three worked examples in BPS (customer service, finance, team lead) showing how communication habits change daily work, feedback and career progress.
+
+## Other paths and choices
+
+- [Who are you? Beyond grades](https://enaasan.online/career-exploration/01-who-are-you.html): Understand your strengths, interests, values, and working style. A self-discovery framework for college graduates choosing their next career.
+- [Need money now? Using gig work without losing your plan](https://enaasan.online/gig-work/): Just moved to a city and need income? Gig work is more than delivery. Use the Enaasan Gig Work Skill Pyramid to find the level you can enter, read earnings claims honestly, protect your study time and check your safety net.
+- [Is a job the only option? Build your own business](https://enaasan.online/start-a-business/): For Grade 12, college students and fresh graduates in India thinking about a business instead of, or alongside, a job. Job or business or both, kinds of business, testing an idea on a small budget, family business, money basics, registration, government support and a 30-day plan.
+
+## Research
+
+- [Research reports](https://enaasan.online/reports/): Enaasan Research: monthly reports on education and careers in India. Every number cites a public source or our own published survey method. No modelled or estimated figures.
+- [Report 1: Who India graduates](https://enaasan.online/reports/who-india-graduates/): India's newest official graduate data (AISHE, released 8 July 2026): for every engineering graduate, colleges produce about 5.5 graduates in Arts, Science or Commerce.
+- [Report 2: The career choice gap](https://enaasan.online/reports/career-choice-gap/): More than one in five young Indian graduates who want work cannot find it (22.3%, PLFS 2025). Unemployment among young graduates and diploma holders from official MoSPI data.
+- [Report 3: From degree to payroll](https://enaasan.online/reports/degree-to-payroll/): Formal-payroll entry per 100 young people ranges from 11.1 in Maharashtra to 0.3 in Bihar (EPFO, AISHE 2023-24). State-by-state guide for students and parents.
+- [Brief: After the degree](https://enaasan.online/reports/after-the-degree/): Only 23% of large employers put a degree among their top three ways to judge skills by 2032. What that means for Indian students, from the WEF Future of Jobs Report 2027.
+- [Share your experience: career surveys](https://enaasan.online/survey/): Three short anonymous surveys for students, new working professionals and job seekers in India. For adults. About three minutes each.
+
+## About
+
+- [About enaasan](https://enaasan.online/about.html): What enaasan is, why it exists, and what it promises Indian students navigating one of the most consequential decisions of their lives.
+- [Contact](https://enaasan.online/about.html#contact)
+- [Author](https://enaasan.online/author/siddique-ahamed/): Siddique Ahamed is a learning and development professional with 23+ years of experience in corporate learning, workforce skills, and learning technology. He conceptualises, reviews and publishes the guides on enaasan.
+- [Privacy Policy](https://enaasan.online/privacy.html): How enaasan handles your information, analytics, cookies, and data.
+- [Terms and Disclaimer](https://enaasan.online/terms.html): enaasan is a free career guidance resource, not a certified counsellor. Read our terms of use and disclaimer before making career decisions.
+
+## Optional
+
+- [Full site map (XML)](https://enaasan.online/sitemap.xml): every page, for crawlers
+- [Site map (HTML)](https://enaasan.online/sitemap.html): every page, grouped by purpose
